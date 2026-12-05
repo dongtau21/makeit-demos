@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>카페 코모이도이 · 성미산로 31</title>
+<meta name="description" content="성산동 성미산로 31 효원빌딩 1층 카페 코모이도이. 토스트와 디저트, 핸드드립. 예약과 주문 문의를 바로 남겨보세요.">
+<meta name="theme-color" content="#EDE2D0">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap" rel="stylesheet">
+<style>
+:root{--beige:#EDE2D0;--paper:#FAF6EE;--latte:#C8A27C;--brown:#6A4932;--cocoa:#3C2A1F;--mute:#8A7766;--line:#E1D3BE;--sage:#7E8B6A}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Pretendard Variable",Pretendard,"Noto Sans KR",system-ui,sans-serif;background:#DDD0BB;color:var(--cocoa);line-height:1.6;-webkit-font-smoothing:antialiased;word-break:keep-all}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--brown);outline-offset:3px;border-radius:8px}
+.round{font-family:"Gowun Dodum",sans-serif}
+.app{max-width:440px;margin:0 auto;background:var(--beige);min-height:100vh;padding-bottom:20px}
+@media(min-width:480px){.app{box-shadow:0 30px 80px rgba(60,42,31,.2)}}
+
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;font-size:13px}
+.top .logo{font-family:"Gowun Dodum",sans-serif;font-size:18px}
+.top nav{display:flex;gap:14px;color:var(--mute)}
+
+.hero{padding:22px 20px 30px;text-align:center}
+.plate{width:168px;height:168px;margin:0 auto;border-radius:50%;background:var(--paper);display:grid;place-items:center;box-shadow:inset 0 0 0 10px #F3EBDD}
+.plate svg{width:104px;height:104px}
+.hero h1{font-family:"Gowun Dodum",sans-serif;font-weight:400;font-size:40px;margin-top:22px;letter-spacing:-.02em}
+.hero h1 small{display:block;font-size:14px;color:var(--mute);letter-spacing:.08em;margin-top:2px}
+.hero .lead{margin-top:12px;font-size:16px;color:#5A4434}
+.badges{display:flex;justify-content:center;gap:8px;margin-top:18px;flex-wrap:wrap}
+.badge{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 13px;border-radius:999px;background:var(--paper);font-size:13px;font-weight:600;color:var(--brown)}
+.badge svg{width:16px;height:16px}
+.hours{margin-top:14px;font-size:14px;color:var(--mute)}
+.cta{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.btn{height:52px;border-radius:26px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:600;font-size:15px}
+.btn.fill{background:var(--cocoa);color:var(--paper)}
+.btn.out{background:var(--paper);color:var(--cocoa)}
+.btn svg{width:17px;height:17px}
+.btn.wide{grid-column:1/-1;background:var(--latte);color:var(--cocoa)}
+
+section.block{padding:40px 20px 0}
+.h2{font-family:"Gowun Dodum",sans-serif;font-size:26px;font-weight:400;line-height:1.35}
+.desc{font-size:14px;color:var(--mute);margin-top:6px}
+
+/* 문의서 */
+.slip{margin-top:18px;background:var(--paper);border-radius:22px 22px 6px 6px;padding:22px 20px 26px;position:relative}
+.slip::after{content:"";position:absolute;left:0;right:0;bottom:-9px;height:10px;background:radial-gradient(circle at 7px 0,transparent 6px,var(--paper) 6.5px) 0 0/14px 10px repeat-x}
+.slip .head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.5px dashed var(--line);padding-bottom:12px;margin-bottom:6px}
+.slip .head b{font-family:"Gowun Dodum",sans-serif;font-size:19px;font-weight:400}
+.slip .head span{font-size:12px;color:var(--mute)}
+.field{margin-top:16px}
+.field > label,.field > .lab{display:block;font-size:13px;font-weight:600;margin-bottom:7px;color:var(--brown)}
+.field input,.field select,.field textarea{width:100%;height:48px;border:1px solid var(--line);background:#fff;border-radius:12px;padding:0 14px;font-size:16px}
+.field textarea{height:96px;padding:12px 14px;resize:vertical}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.seg{position:relative}.seg input{position:absolute;left:0;top:0;opacity:0;pointer-events:none}
+.seg label{height:46px;border:1px solid var(--line);background:#fff;border-radius:12px;display:grid;place-items:center;font-size:14px;cursor:pointer}
+.seg input:checked + label{background:var(--cocoa);border-color:var(--cocoa);color:var(--paper);font-weight:600}
+.seg input:focus-visible + label{outline:2px solid var(--brown);outline-offset:2px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stepper{display:flex;align-items:center;justify-content:space-between;height:48px;border:1px solid var(--line);background:#fff;border-radius:12px;padding:0 6px}
+.stepper button{width:38px;height:38px;border-radius:10px;background:var(--beige);font-size:20px;line-height:1}
+.stepper output{font-weight:700;font-size:16px}
+.check{display:flex;gap:10px;align-items:center;font-size:14px;margin-top:14px}
+.check input{width:20px;height:20px;accent-color:var(--cocoa)}
+.err{font-size:13px;color:#B0503A;margin-top:6px;min-height:0}
+.submit{width:100%;height:54px;border-radius:14px;background:var(--cocoa);color:var(--paper);font-weight:700;font-size:16px;margin-top:22px}
+
+/* 메뉴 */
+.mtabs{display:flex;gap:6px;margin-top:16px}
+.mtabs button{height:38px;padding:0 16px;border-radius:999px;background:var(--paper);font-size:14px;color:var(--mute)}
+.mtabs button[aria-selected="true"]{background:var(--brown);color:var(--paper);font-weight:600}
+.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.mcard{background:var(--paper);border-radius:18px;padding:14px;display:flex;flex-direction:column}
+.mcard .art{height:84px;border-radius:12px;display:grid;place-items:center;margin-bottom:12px}
+.mcard .art svg{width:46px;height:46px}
+.mcard b{font-size:15px}
+.mcard span{font-size:13px;color:var(--mute);flex:1}
+.mcard em{font-style:normal;font-size:12px;color:var(--brown);margin-top:8px}
+
+.visit{background:var(--paper);border-radius:20px;padding:20px;margin-top:16px}
+.visit .addr{font-size:17px;font-weight:700}
+.visit .addr small{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.visit dl div{display:flex;gap:14px;padding:12px 0;border-top:1px solid var(--line);font-size:14px}
+.visit dl{margin-top:14px}
+.visit dt{width:62px;color:var(--mute);flex:none}
+footer{padding:40px 20px 30px;text-align:center;font-size:12px;color:var(--mute)}
+footer b{display:block;font-family:"Gowun Dodum",sans-serif;font-weight:400;font-size:22px;color:var(--cocoa)}
+
+/* 모달 */
+.modal{position:fixed;inset:0;background:rgba(40,28,20,.5);display:none;align-items:flex-end;justify-content:center;z-index:20}
+.modal.open{display:flex}
+.sheet{background:var(--paper);width:100%;max-width:440px;border-radius:24px 24px 0 0;padding:22px 20px calc(22px + env(safe-area-inset-bottom));animation:up .25s ease-out}
+@keyframes up{from{transform:translateY(40px);opacity:0}}
+.sheet h3{font-family:"Gowun Dodum",sans-serif;font-weight:400;font-size:22px}
+.sheet p.s{font-size:14px;color:var(--mute);margin-top:4px}
+.sheet pre{white-space:pre-wrap;font-family:inherit;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:14px;font-size:14px;line-height:1.7;max-height:40vh;overflow:auto}
+.sheet .acts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.sheet .acts .btn{border-radius:14px;height:50px}
+.sheet .close{width:100%;height:46px;margin-top:8px;color:var(--mute);font-size:14px}
+.toast{position:fixed;left:50%;top:20px;transform:translateX(-50%);background:var(--cocoa);color:var(--paper);padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:30}
+.toast.show{opacity:1}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="top"><span class="logo">komoidoi</span><nav aria-label="페이지 이동"><a href="#ask">예약 문의</a><a href="#menu">메뉴</a><a href="#visit">오시는 길</a></nav></header>
+
+  <section class="hero">
+    <div class="plate" aria-hidden="true">
+      <svg viewBox="0 0 100 100" fill="none">
+        <path d="M22 44c0-14 12-22 28-22s28 8 28 22c0 4-3 6-6 6v26a4 4 0 0 1-4 4H32a4 4 0 0 1-4-4V50c-3 0-6-2-6-6z" fill="#E7C89E" stroke="#6A4932" stroke-width="2.5"/>
+        <path d="M32 52v22h36V52" fill="#F6E4C4"/>
+        <rect x="40" y="56" width="20" height="12" rx="3" fill="#FFF7E5" stroke="#C8A27C" stroke-width="2"/>
+      </svg>
+    </div>
+    <h1>코모이도이<small>cafe komoidoi</small></h1>
+    <p class="lead">구운 토스트 냄새와 핸드드립 한 잔이 있는 성미산로의 작은 카페</p>
+    <div class="badges">
+      <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg>건물 뒤편 주차 가능</span>
+      <span class="badge"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="6" cy="10" r="2"/><circle cx="10" cy="6" r="2"/><circle cx="14" cy="6" r="2"/><circle cx="18" cy="10" r="2"/><path d="M12 11c-3 0-6 4-6 7 0 2 2 3 3 2.5 1-.5 2-1 3-1s2 .5 3 1c1 .5 3-.5 3-2.5 0-3-3-7-6-7z"/></svg>반려동물 동반 가능</span>
+    </div>
+    <p class="hours" id="hoursText"></p>
+    <div class="cta">
+      <a class="btn fill" id="mapBtn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>길찾기</a>
+      <a class="btn out" href="https://instagram.com/cafe.komoidoi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>인스타그램</a>
+      <a class="btn wide" href="#ask">예약 · 주문 문의 남기기</a>
+    </div>
+  </section>
+
+  <section class="block" id="ask">
+    <h2 class="h2">예약 · 주문 문의</h2>
+    <p class="desc">작성한 내용을 정리해 드려요. 복사해서 인스타그램 DM이나 카카오톡으로 보내주시면 확인 후 답장드릴게요.</p>
+    <form class="slip" id="form" novalidate>
+      <div class="head"><b>문의서</b><span id="today"></span></div>
+
+      <div class="field">
+        <span class="lab" id="typeLab">무엇을 문의하시나요?</span>
+        <div class="seg" role="radiogroup" aria-labelledby="typeLab">
+          <input type="radio" name="type" id="ty1" value="좌석 예약" checked><label for="ty1">좌석 예약</label>
+          <input type="radio" name="type" id="ty2" value="디저트 주문"><label for="ty2">디저트 주문</label>
+          <input type="radio" name="type" id="ty3" value="단체 · 대관"><label for="ty3">단체 · 대관</label>
+        </div>
+      </div>
+
+      <div class="two">
+        <div class="field"><label for="date">날짜</label><input type="date" id="date" required></div>
+        <div class="field"><label for="time">시간</label>
+          <select id="time">
+            <option>11:00</option><option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option>
+          </select>
+        </div>
+      </div>
+      <p class="err" id="dateErr" role="alert"></p>
+
+      <div class="field">
+        <span class="lab" id="cntLab">인원</span>
+        <div class="stepper" aria-labelledby="cntLab">
+          <button type="button" id="minus" aria-label="인원 줄이기">−</button>
+          <output id="cnt" aria-live="polite">2명</output>
+          <button type="button" id="plus" aria-label="인원 늘리기">+</button>
+        </div>
+      </div>
+
+      <div class="two">
+        <div class="field"><label for="name">이름</label><input id="name" autocomplete="name" placeholder="홍길동" required></div>
+        <div class="field"><label for="contact">연락처 <span style="font-weight:400;color:var(--mute)">(선택)</span></label><input id="contact" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000"></div>
+      </div>
+      <p class="err" id="nameErr" role="alert"></p>
+
+      <div class="field"><label for="memo">요청사항</label><textarea id="memo" placeholder="예) 창가 자리 원해요 / 반려견 1마리 함께 가요 / 레터링 문구"></textarea></div>
+      <label class="check"><input type="checkbox" id="pet"> 반려동물과 함께 방문해요</label>
+      <label class="check"><input type="checkbox" id="car"> 차를 가져가요 (건물 뒤편 주차)</label>
+
+      <button class="submit" type="submit">문의 내용 정리하기</button>
+    </form>
+  </section>
+
+  <section class="block" id="menu">
+    <h2 class="h2">메뉴</h2>
+    <p class="desc">대표 메뉴 예시예요. 가격과 그날의 디저트는 매장에서 확인해 주세요.</p>
+    <div class="mtabs" role="tablist" id="mtabs"></div>
+    <div class="mgrid" id="mgrid"></div>
+  </section>
+
+  <section class="block" id="visit">
+    <h2 class="h2">오시는 길</h2>
+    <div class="visit">
+      <p class="addr">서울 마포구 성미산로 31<small>효원빌딩 1층</small></p>
+      <dl>
+        <div><dt>주차</dt><dd>건물 뒤편에 주차할 수 있어요</dd></div>
+        <div><dt>반려동물</dt><dd>함께 들어올 수 있어요. 리드줄은 꼭 해주세요</dd></div>
+        <div><dt>영업</dt><dd id="hoursText2"></dd></div>
+        <div><dt>인스타</dt><dd><a href="https://instagram.com/cafe.komoidoi" target="_blank" rel="noopener"><u>@cafe.komoidoi</u></a></dd></div>
+      </dl>
+      <div class="cta" style="margin-top:14px">
+        <a class="btn fill" id="mapBtn2" target="_blank" rel="noopener">네이버 지도</a>
+        <button class="btn out" id="copyAddr" style="background:var(--beige)">주소 복사</button>
+      </div>
+    </div>
+  </section>
+
+  <footer><b>코모이도이</b>서울 마포구 성미산로 31 효원빌딩 1층<br>© 2026 cafe komoidoi</footer>
+</div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="sheet">
+    <h3 id="mTitle">문의 내용을 정리했어요</h3>
+    <p class="s">아래 내용을 복사해서 DM이나 카카오톡으로 보내주세요. 답장을 받으면 예약이 확정돼요.</p>
+    <pre id="summary"></pre>
+    <div class="acts">
+      <button class="btn fill" id="copyDm">복사하고 DM 열기</button>
+      <button class="btn out" id="share" style="background:var(--beige)">카톡 · 메시지로 보내기</button>
+    </div>
+    <button class="close" id="closeModal">수정하기</button>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+/* ===== 사장님 수정 영역 ===== */
+const STORE = {
+  name:"카페 코모이도이", insta:"cafe.komoidoi", address:"서울 마포구 성미산로 31 효원빌딩 1층",
+  map:"https://map.naver.com/p/search/" + encodeURIComponent("카페 코모이도이 성미산로 31"),
+  hours:"영업시간과 휴무는 인스타그램 공지에서 확인해 주세요",
+  maxPeople: 12,
+};
+const MENU = {
+  "토스트":[
+    {n:"버터 토스트", d:"두툼하게 구운 식빵과 버터", art:"toast"},
+    {n:"햄 치즈 토스트", d:"대표 메뉴 예시", art:"toast"},
+    {n:"계절 과일 토스트", d:"시즌마다 바뀌어요", art:"toast"},
+    {n:"에그 토스트", d:"부드러운 스크램블", art:"toast"},
+  ],
+  "디저트":[
+    {n:"오늘의 케이크", d:"인스타그램에서 확인", art:"cake"},
+    {n:"푸딩", d:"대표 메뉴 예시", art:"cake"},
+    {n:"구움과자", d:"포장 가능", art:"cake"},
+  ],
+  "핸드드립":[
+    {n:"핸드드립", d:"원두 2~3종 중 선택", art:"cup"},
+    {n:"아메리카노", d:"고소한 블렌드", art:"cup"},
+    {n:"카페 라떼", d:"따뜻하게 · 차갑게", art:"cup"},
+  ],
+};
+/* ===== 수정 영역 끝 ===== */
+
+const ART = {
+  toast:{bg:"#F1DDBF",svg:'<path d="M8 22c0-8 7-12 16-12s16 4 16 12c0 2-2 3-3 3v15a3 3 0 0 1-3 3H14a3 3 0 0 1-3-3V25c-1 0-3-1-3-3z" fill="#E1B884" stroke="#6A4932" stroke-width="2"/>'},
+  cake:{bg:"#EBD9D0",svg:'<path d="M10 24h28v16H10z" fill="#FBEFE6" stroke="#6A4932" stroke-width="2"/><path d="M10 24c4-6 24-6 28 0" fill="#E9B8A8" stroke="#6A4932" stroke-width="2"/><circle cx="24" cy="15" r="3" fill="#B5473A"/>'},
+  cup:{bg:"#E2DACB",svg:'<path d="M10 18h24v12a10 10 0 0 1-10 10h-4A10 10 0 0 1 10 30z" fill="#fff" stroke="#6A4932" stroke-width="2"/><path d="M34 21h3a4 4 0 0 1 0 8h-3" stroke="#6A4932" stroke-width="2" fill="none"/><path d="M18 8c-2 3 2 4 0 7M24 8c-2 3 2 4 0 7" stroke="#C8A27C" stroke-width="2" fill="none"/>'},
+};
+const $ = id => document.getElementById(id);
+["mapBtn","mapBtn2"].forEach(i => $(i).href = STORE.map);
+$("hoursText").textContent = STORE.hours; $("hoursText2").textContent = STORE.hours;
+
+/* 메뉴 탭 */
+const cats = Object.keys(MENU);
+$("mtabs").innerHTML = cats.map((c,i) => `<button role="tab" aria-selected="${i===0}" data-c="${c}">${c}</button>`).join("");
+function showCat(c){
+  $("mgrid").innerHTML = MENU[c].map(m => `<div class="mcard"><div class="art" style="background:${ART[m.art].bg}"><svg viewBox="0 0 48 48" aria-hidden="true">${ART[m.art].svg}</svg></div><b>${m.n}</b><span>${m.d}</span><em>${m.p || "가격 매장 확인"}</em></div>`).join("");
+  document.querySelectorAll("#mtabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.c === c));
+}
+$("mtabs").addEventListener("click", e => { if (e.target.dataset.c) showCat(e.target.dataset.c); });
+showCat(cats[0]);
+
+/* 폼 */
+const pad = n => String(n).padStart(2,"0");
+const now = new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Seoul"}));
+const todayStr = `${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
+$("date").min = todayStr;
+$("today").textContent = `작성일 ${now.getMonth()+1}월 ${now.getDate()}일`;
+let count = 2;
+const setCnt = v => { count = Math.min(STORE.maxPeople, Math.max(1, v)); $("cnt").textContent = `${count}명`; };
+$("minus").onclick = () => setCnt(count-1);
+$("plus").onclick = () => setCnt(count+1);
+
+const DOW = "일월화수목금토";
+$("form").addEventListener("submit", e => {
+  e.preventDefault();
+  const date = $("date").value, name = $("name").value.trim();
+  $("dateErr").textContent = date ? "" : "방문하거나 픽업할 날짜를 골라주세요.";
+  $("nameErr").textContent = name ? "" : "답장드릴 때 확인할 이름을 적어주세요.";
+  if (!date){ $("date").focus(); return; }
+  if (!name){ $("name").focus(); return; }
+  const d = new Date(date + "T00:00:00");
+  const type = document.querySelector('input[name="type"]:checked').value;
+  const lines = [
+    `[${STORE.name} ${type} 문의]`,
+    `날짜: ${d.getMonth()+1}월 ${d.getDate()}일 (${DOW[d.getDay()]}) ${$("time").value}`,
+    `인원: ${count}명`,
+    `이름: ${name}`,
+  ];
+  if ($("contact").value.trim()) lines.push(`연락처: ${$("contact").value.trim()}`);
+  const extra = [$("pet").checked && "반려동물 동반", $("car").checked && "차량 방문"].filter(Boolean);
+  if (extra.length) lines.push(`참고: ${extra.join(", ")}`);
+  if ($("memo").value.trim()) lines.push(`요청사항: ${$("memo").value.trim()}`);
+  $("summary").textContent = lines.join("\n");
+  $("modal").classList.add("open");
+  $("copyDm").focus();
+});
+const close = () => $("modal").classList.remove("open");
+$("closeModal").onclick = close;
+$("modal").addEventListener("click", e => { if (e.target.id === "modal") close(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape") close(); });
+
+const toast = m => { $("toast").textContent = m; $("toast").classList.add("show"); setTimeout(() => $("toast").classList.remove("show"), 1800); };
+async function copy(text){ try { await navigator.clipboard.writeText(text); return true; } catch { return false; } }
+$("copyDm").onclick = async () => {
+  const ok = await copy($("summary").textContent);
+  toast(ok ? "복사했어요. DM 창에 붙여넣어 주세요" : "길게 눌러 직접 복사해 주세요");
+  setTimeout(() => window.open(`https://ig.me/m/${STORE.insta}`, "_blank", "noopener"), 500);
+};
+$("share").onclick = async () => {
+  const text = $("summary").textContent;
+  if (navigator.share){ try { await navigator.share({ text }); } catch {} }
+  else { const ok = await copy(text); toast(ok ? "복사했어요. 카카오톡에 붙여넣어 주세요" : "길게 눌러 직접 복사해 주세요"); }
+};
+$("copyAddr").onclick = async () => { const ok = await copy(STORE.address); toast(ok ? "주소를 복사했어요" : STORE.address); };
+</script>
+</body>
+</html>
