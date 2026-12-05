@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>김효식당 · 2017년부터 성산동 작은 선술집</title>
+<meta name="description" content="연남로11길 52, 2017년부터 성산동 구석을 지켜온 작은 선술집 김효식당. 이용 규칙, 오늘의 안주와 주류, 오시는 길.">
+<meta name="theme-color" content="#101624">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Song+Myung&display=swap" rel="stylesheet">
+<style>
+:root{--night:#101624;--navy:#18223A;--char:#22252C;--amber:#E9A23B;--glow:#FFCB7A;--rice:#F1E6D2;--smoke:#A8A196;--line:rgba(241,230,210,.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Pretendard Variable",Pretendard,"Noto Sans KR",system-ui,sans-serif;background:#0A0E18;color:var(--rice);line-height:1.6;-webkit-font-smoothing:antialiased;word-break:keep-all}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:6px}
+.brush{font-family:"Song Myung",serif;font-weight:400}
+.app{max-width:440px;margin:0 auto;background:var(--night);min-height:100vh;overflow:hidden;padding-bottom:20px}
+@media(min-width:480px){.app{box-shadow:0 0 0 1px rgba(255,255,255,.04),0 40px 100px rgba(0,0,0,.6)}}
+
+/* 공지 배너 */
+.notice{background:var(--amber);color:#1A1206;padding:12px 18px;display:flex;gap:10px;align-items:center;font-weight:700;font-size:14px;line-height:1.45}
+.notice svg{width:22px;height:22px;flex:none}
+.notice a{margin-left:auto;font-size:12px;font-weight:600;text-decoration:underline;white-space:nowrap}
+
+/* hero */
+.hero{position:relative;padding:34px 22px 34px;background:radial-gradient(120% 70% at 75% 25%,rgba(233,162,59,.28) 0%,rgba(233,162,59,0) 55%),var(--night)}
+.lantern{position:absolute;right:30px;top:20px;width:96px}
+.lantern .rope{width:2px;height:24px;background:#5A4A36;margin:0 auto}
+.lantern .body{width:96px;height:150px;border-radius:48px/40px;background:radial-gradient(circle at 50% 45%,#FFE2A8 0%,#F2A23B 55%,#B5541C 100%);position:relative;box-shadow:0 0 60px 10px rgba(233,162,59,.35);display:flex;align-items:center;justify-content:center}
+.lantern .body::before,.lantern .body::after{content:"";position:absolute;left:14px;right:14px;height:12px;background:#2A1C10;border-radius:3px}
+.lantern .body::before{top:-4px}.lantern .body::after{bottom:-4px}
+.lantern .ribs{position:absolute;inset:14px 0;background:repeating-linear-gradient(180deg,transparent 0 13px,rgba(120,50,10,.25) 13px 14px);border-radius:inherit}
+.lantern span{writing-mode:vertical-rl;font-family:"Song Myung",serif;font-size:30px;color:#4A1D0A;letter-spacing:.08em;position:relative}
+.hero .since{font-size:13px;color:var(--amber);margin-top:6px}
+.hero h1{font-family:"Song Myung",serif;font-weight:400;font-size:54px;line-height:1.1;margin-top:120px}
+.hero .lead{font-size:16px;color:#D9CFBF;margin-top:14px;max-width:18em}
+.hero .hours{margin-top:18px;display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--smoke);border:1px solid var(--line);border-radius:999px;padding:7px 14px}
+.hero .hours i{width:8px;height:8px;border-radius:50%;background:var(--amber);box-shadow:0 0 8px var(--amber)}
+.cta{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.btn{height:52px;border-radius:12px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:700;font-size:15px}
+.btn svg{width:17px;height:17px}
+.btn.amber{background:var(--amber);color:#1A1206}
+.btn.line{border:1px solid rgba(241,230,210,.3)}
+
+section.block{padding:44px 20px 0}
+.h2{font-family:"Song Myung",serif;font-weight:400;font-size:30px;line-height:1.2;color:var(--rice)}
+.desc{font-size:14px;color:var(--smoke);margin-top:6px}
+
+/* 이용 규칙 */
+.rules{margin-top:16px;display:flex;flex-direction:column;gap:8px}
+.rule{display:grid;grid-template-columns:54px 1fr;gap:14px;align-items:center;background:var(--navy);padding:14px 16px;border-radius:14px}
+.rule.main{background:var(--rice);color:var(--night)}
+.rule .big{font-family:"Song Myung",serif;font-size:34px;line-height:1;text-align:center;color:var(--amber)}
+.rule.main .big{color:#B0521C}
+.rule b{display:block;font-size:15px}
+.rule p{font-size:13px;color:var(--smoke)}
+.rule.main p{color:#5B5248}
+
+/* 메뉴판 */
+.board{margin-top:16px;background:var(--rice);color:#231A12;border-radius:6px;padding:6px 16px 18px;position:relative;box-shadow:inset 0 0 0 6px #2C2118,inset 0 0 0 8px #4A3A2A}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);margin:12px 0 4px;border-bottom:2px solid #231A12}
+.tabs button{height:46px;font-family:"Song Myung",serif;font-size:20px;color:#8A7A66}
+.tabs button[aria-selected="true"]{color:#231A12;box-shadow:inset 0 -4px 0 #B0521C}
+.today{font-size:12px;color:#7A6A56;text-align:right;margin-top:8px}
+.mrow{display:flex;align-items:baseline;gap:8px;padding:12px 0;border-bottom:1px dashed #CDBDA3}
+.mrow:last-child{border-bottom:0}
+.mrow .n{font-weight:700;font-size:16px}
+.mrow .n small{display:block;font-weight:400;font-size:12px;color:#7A6A56}
+.mrow .dots{flex:1;border-bottom:1px dotted #B9A78B;transform:translateY(-4px)}
+.mrow .p{font-size:13px;color:#8A4A1C;white-space:nowrap}
+.mrow .tag{font-size:11px;background:#B0521C;color:var(--rice);padding:1px 7px;border-radius:4px;margin-left:6px;vertical-align:2px}
+
+.visit{margin-top:16px;background:var(--char);border-radius:18px;padding:20px}
+.visit .addr{font-size:17px;font-weight:700}
+.visit .addr small{display:block;font-size:13px;color:var(--smoke);font-weight:400}
+.visit dl{margin-top:10px}
+.visit dl div{display:flex;gap:14px;padding:12px 0;border-top:1px solid var(--line);font-size:14px}
+.visit dt{width:56px;color:var(--smoke);flex:none}
+.visit .cta{margin-top:14px}
+footer{padding:44px 20px 28px;text-align:center;font-size:12px;color:#6F6A62}
+footer b{display:block;font-family:"Song Myung",serif;font-weight:400;font-size:26px;color:var(--amber)}
+@media (prefers-reduced-motion:no-preference){
+  .lantern{transform-origin:50% 0;animation:sway 6s ease-in-out infinite}
+  @keyframes sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="notice" role="note">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M17 11h4M19 9v4"/></svg>
+    <span id="noticeText"></span>
+    <a href="#rules">이용 규칙</a>
+  </div>
+
+  <section class="hero">
+    <div class="lantern" aria-hidden="true"><div class="rope"></div><div class="body"><div class="ribs"></div><span>김효</span></div></div>
+    <h1>김효식당</h1>
+    <p class="since">2017년부터 성산동 구석에서</p>
+    <p class="lead">불 켜진 작은 선술집. 오늘 들어온 재료로 만든 안주와 술 한 잔.</p>
+    <p class="hours"><i></i><span id="hoursText"></span></p>
+    <div class="cta">
+      <a class="btn amber" id="mapBtn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>길찾기</a>
+      <a class="btn line" href="https://instagram.com/kimhyokitchen3" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>인스타그램</a>
+    </div>
+  </section>
+
+  <section class="block" id="rules">
+    <h2 class="h2">들어오시기 전에</h2>
+    <p class="desc">자리가 몇 개 없는 작은 가게라 함께 지켜주시면 좋겠어요.</p>
+    <div class="rules" id="ruleList"></div>
+  </section>
+
+  <section class="block" id="menu">
+    <h2 class="h2">오늘의 차림</h2>
+    <p class="desc">대표 메뉴 예시예요. 그날 재료에 따라 바뀌고, 가격은 가게 메뉴판을 기준으로 해요.</p>
+    <div class="board">
+      <div class="tabs" role="tablist" id="tabs"></div>
+      <p class="today" id="todayLabel"></p>
+      <div id="menuList" role="tabpanel"></div>
+    </div>
+  </section>
+
+  <section class="block" id="visit">
+    <h2 class="h2">찾아오는 길</h2>
+    <div class="visit">
+      <p class="addr">서울 마포구 연남로11길 52<small>성산동 골목 안쪽, 불 켜진 등을 찾아오세요</small></p>
+      <dl>
+        <div><dt>영업</dt><dd id="hoursText2"></dd></div>
+        <div><dt>입장</dt><dd id="noticeText2"></dd></div>
+        <div><dt>주차</dt><dd>주차 공간이 없어요. 술 한잔하러 오실 땐 대중교통으로 오세요</dd></div>
+        <div><dt>인스타</dt><dd><a href="https://instagram.com/kimhyokitchen3" target="_blank" rel="noopener"><u>@kimhyokitchen3</u></a></dd></div>
+      </dl>
+      <div class="cta">
+        <a class="btn amber" id="mapBtn2" target="_blank" rel="noopener">네이버 지도</a>
+        <a class="btn line" href="https://ig.me/m/kimhyokitchen3" target="_blank" rel="noopener">DM 문의</a>
+      </div>
+    </div>
+  </section>
+
+  <footer><b>김효식당</b>서울 마포구 연남로11길 52 · since 2017<br>지나친 음주는 건강을 해칩니다. 미성년자에게는 주류를 판매하지 않아요.<br>© 2026 김효식당</footer>
+</div>
+
+<script>
+/* ===== 사장님 수정 영역 ===== */
+const NOTICE = "가게가 협소해 한 팀 3인 이하만 입장할 수 있어요";
+const RULES = [
+  { big:"3", t:"한 팀 3인 이하", d:"4명 이상은 나눠 앉을 수 없어요. 양해 부탁드려요.", main:true },
+  { big:"酒", t:"1인 1주류 또는 1안주", d:"작은 가게를 함께 쓰기 위한 약속이에요." },
+  { big:"待", t:"만석일 땐 잠시 기다려 주세요", d:"자리가 나면 순서대로 안내해 드려요." },
+  { big:"19", t:"신분증을 챙겨주세요", d:"미성년자는 출입할 수 없어요." },
+];
+const MENU = {
+  "요리":[
+    { n:"오늘의 사시미", d:"그날 들어온 생선", tag:"오늘" },
+    { n:"모츠니", d:"푹 끓인 곱창 조림" },
+    { n:"닭 가라아게", d:"생강 간장에 재운 닭튀김" },
+    { n:"계절 나베", d:"대표 메뉴 예시" },
+  ],
+  "사이드":[
+    { n:"감자 샐러드", d:"마요네즈 듬뿍" },
+    { n:"오이 절임", d:"입가심용" },
+    { n:"오니기리", d:"마무리 한 끼" },
+  ],
+  "주류":[
+    { n:"생맥주", d:"잔으로" },
+    { n:"하이볼", d:"레몬 · 진저" },
+    { n:"사케", d:"도쿠리 · 잔, 그날의 리스트" },
+    { n:"소주 · 막걸리", d:"병으로" },
+  ],
+};
+const HOURS_TEXT = "영업시간과 휴무는 인스타그램 공지에서 확인해 주세요";
+const MAP = "https://map.naver.com/p/search/" + encodeURIComponent("김효식당 연남로11길 52");
+/* ===== 수정 영역 끝 ===== */
+
+const $ = id => document.getElementById(id);
+$("noticeText").textContent = NOTICE; $("noticeText2").textContent = NOTICE;
+$("hoursText").textContent = HOURS_TEXT; $("hoursText2").textContent = HOURS_TEXT;
+$("mapBtn").href = MAP; $("mapBtn2").href = MAP;
+$("ruleList").innerHTML = RULES.map(r => `<div class="rule ${r.main ? "main" : ""}"><span class="big" aria-hidden="true">${r.big}</span><span><b>${r.t}</b><p>${r.d}</p></span></div>`).join("");
+
+const now = new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Seoul"}));
+$("todayLabel").textContent = `${now.getMonth()+1}월 ${now.getDate()}일 기준`;
+
+const cats = Object.keys(MENU);
+$("tabs").innerHTML = cats.map((c,i) => `<button role="tab" aria-selected="${i===0}" data-c="${c}">${c}</button>`).join("");
+function show(c){
+  document.querySelectorAll("#tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.c === c));
+  $("menuList").innerHTML = MENU[c].map(m => `<div class="mrow"><span class="n">${m.n}${m.tag ? `<span class="tag">${m.tag}</span>` : ""}<small>${m.d}</small></span><span class="dots" aria-hidden="true"></span><span class="p">${m.p || "가게 확인"}</span></div>`).join("");
+}
+$("tabs").addEventListener("click", e => { if (e.target.dataset.c) show(e.target.dataset.c); });
+show(cats[0]);
+</script>
+</body>
+</html>
