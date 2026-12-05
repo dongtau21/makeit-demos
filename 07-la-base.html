@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>La Base 라바즈 · Pâtisserie · 망원동</title>
+<meta name="description" content="망원동 프랑스 디저트 · 베이커리 라바즈. 시즌 케이크와 홀케이크 픽업 예약, 보관 방법 안내.">
+<meta name="theme-color" content="#F5EAD4">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--butter:#F5EAD4;--paper:#FFFBF3;--bordeaux:#6B1C2A;--wine:#8C2C3C;--navy:#1B2540;--ink:#2B2026;--mute:#857467;--line:#E6D8BD;--gold:#B8955A}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Pretendard Variable",Pretendard,"Noto Sans KR",system-ui,sans-serif;background:#E9DCC2;color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;word-break:keep-all}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--bordeaux);outline-offset:3px;border-radius:4px}
+.serif{font-family:"Noto Serif KR",serif}
+.fr{font-family:"Cormorant Garamond",serif}
+.app{max-width:440px;margin:0 auto;background:var(--butter);min-height:100vh;padding-bottom:20px;overflow:hidden}
+@media(min-width:480px){.app{box-shadow:0 30px 80px rgba(43,32,38,.2)}}
+
+.top{background:var(--navy);color:var(--butter);display:flex;justify-content:space-between;align-items:center;padding:12px 20px;font-size:13px}
+.top nav{display:flex;gap:14px;opacity:.85}
+
+.hero{padding:40px 22px 34px;text-align:center;border-bottom:1px solid var(--line)}
+.hero .crest{width:64px;height:64px;margin:0 auto;border:1.5px solid var(--bordeaux);border-radius:50%;display:grid;place-items:center;color:var(--bordeaux)}
+.hero .crest span{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:26px;line-height:1}
+.hero h1{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:68px;line-height:1;color:var(--bordeaux);margin-top:18px;letter-spacing:-.01em}
+.hero .ko{font-family:"Noto Serif KR",serif;font-size:15px;color:var(--navy);margin-top:8px}
+.hero .lead{font-size:16px;margin:20px auto 0;max-width:20em;color:#4A3B40}
+.hero .note{margin-top:14px;font-size:13px;color:var(--mute)}
+.cta{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.btn{height:52px;border-radius:2px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:600;font-size:15px}
+.btn svg{width:17px;height:17px}
+.btn.bx{background:var(--bordeaux);color:var(--paper)}
+.btn.nv{border:1.5px solid var(--navy);color:var(--navy)}
+.btn.full{grid-column:1/-1;background:var(--navy);color:var(--paper)}
+
+section.block{padding:44px 20px 0}
+.h2{font-family:"Noto Serif KR",serif;font-weight:700;font-size:25px;color:var(--navy);line-height:1.35}
+.h2 .fr{display:block;font-style:italic;font-weight:500;font-size:20px;color:var(--bordeaux)}
+.desc{font-size:14px;color:var(--mute);margin-top:8px}
+
+/* 케이크 선택 */
+.cakes{display:flex;flex-direction:column;gap:10px;margin-top:18px}
+.cake{position:relative}
+.cake input{position:absolute;left:0;top:0;opacity:0;pointer-events:none}
+.cake label{display:grid;grid-template-columns:70px 1fr;gap:14px;align-items:center;background:var(--paper);padding:14px;border:1.5px solid var(--line);cursor:pointer}
+.cake input:checked + label{border-color:var(--bordeaux);box-shadow:inset 0 0 0 1px var(--bordeaux)}
+.cake input:focus-visible + label{outline:2px solid var(--bordeaux);outline-offset:2px}
+.cake input:disabled + label{opacity:.5;cursor:not-allowed}
+.cake .pic{width:70px;height:70px;border-radius:50%;display:grid;place-items:center}
+.cake .pic svg{width:50px;height:50px}
+.cake b{font-size:16px;display:block;line-height:1.35}
+.cake .frn{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:15px;color:var(--bordeaux)}
+.cake small{display:block;font-size:12px;color:var(--mute);margin-top:2px}
+.dday{position:absolute;top:10px;right:10px;font-size:11px;font-weight:700;padding:3px 8px;background:var(--bordeaux);color:var(--paper)}
+.dday.soon{background:#C0392B}
+.dday.closed{background:#8B8178}
+.dday.always{background:var(--navy)}
+
+.form{background:var(--paper);margin-top:14px;padding:20px 18px;border:1px solid var(--line)}
+.field{margin-top:16px}
+.field:first-child{margin-top:0}
+.field > label,.lab{display:block;font-size:13px;font-weight:700;color:var(--navy);margin-bottom:7px}
+.field input,.field select,.field textarea{width:100%;height:48px;border:1px solid var(--line);background:#fff;padding:0 13px;font-size:16px;border-radius:2px}
+.field textarea{height:84px;padding:11px 13px;resize:vertical}
+.hint{font-size:12px;color:var(--mute);margin-top:5px}
+.err{font-size:13px;color:#B02E2E;margin-top:5px}
+.slots{display:grid;grid-template-columns:repeat(2,1fr);gap:6px}
+.slots{position:relative}.slots input{position:absolute;left:0;top:0;opacity:0;pointer-events:none}
+.slots label{height:44px;border:1px solid var(--line);background:#fff;display:grid;place-items:center;font-size:14px;cursor:pointer}
+.slots input:checked + label{background:var(--navy);color:var(--paper);border-color:var(--navy);font-weight:600}
+.slots input:focus-visible + label{outline:2px solid var(--bordeaux);outline-offset:2px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.qty{display:flex;align-items:center;justify-content:space-between;height:48px;border:1px solid var(--line);background:#fff;padding:0 5px}
+.qty button{width:38px;height:38px;background:var(--butter);font-size:20px}
+.qty output{font-weight:700}
+
+.ticket{margin-top:16px;background:var(--navy);color:var(--butter);padding:20px 18px;position:relative}
+.ticket::before,.ticket::after{content:"";position:absolute;top:50%;width:18px;height:18px;border-radius:50%;background:var(--butter);transform:translateY(-50%)}
+.ticket::before{left:-9px}.ticket::after{right:-9px}
+.ticket h3{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:500;font-size:22px;color:#E9D3A8}
+.ticket pre{white-space:pre-wrap;font-family:inherit;font-size:14px;line-height:1.75;margin-top:8px;border-top:1px dashed rgba(245,234,212,.3);padding-top:10px}
+.ticket .acts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.ticket .acts button{height:48px;font-weight:700;font-size:14px}
+.ticket .copy{background:var(--butter);color:var(--navy)}
+.ticket .send{background:var(--bordeaux);color:var(--paper)}
+.ticket .warn{font-size:12px;color:#C9B994;margin-top:10px}
+
+/* 보관 */
+.care{margin-top:16px;display:grid;gap:8px}
+.care div{display:grid;grid-template-columns:44px 1fr;gap:12px;background:var(--paper);padding:14px;border-left:3px solid var(--bordeaux)}
+.care svg{width:28px;height:28px;color:var(--bordeaux);margin:4px auto 0}
+.care b{display:block;font-size:15px}
+.care p{font-size:13px;color:#5B4C4F}
+
+.visit{margin-top:16px;background:var(--paper);padding:20px;border:1px solid var(--line)}
+.visit .addr{font-family:"Noto Serif KR",serif;font-weight:700;font-size:17px}
+.visit dl{margin-top:10px}
+.visit dl div{display:flex;gap:14px;padding:12px 0;border-top:1px solid var(--line);font-size:14px}
+.visit dt{width:56px;color:var(--mute);flex:none}
+footer{padding:44px 20px 28px;text-align:center;font-size:12px;color:var(--mute)}
+footer b{display:block;font-family:"Cormorant Garamond",serif;font-size:34px;color:var(--bordeaux);font-weight:600}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--bordeaux);color:#fff;padding:10px 16px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
+.toast.show{opacity:1}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="top"><span class="fr" style="font-size:17px;font-style:italic">La Base</span><nav aria-label="페이지 이동"><a href="#order">픽업 예약</a><a href="#care">보관법</a><a href="#visit">오시는 길</a></nav></header>
+
+  <section class="hero">
+    <div class="crest" aria-hidden="true"><span>LB</span></div>
+    <h1>La Base</h1>
+    <p class="ko">라바즈 · 프랑스 디저트와 베이커리</p>
+    <p class="lead">망원동 골목에서 매일 굽는 프랑스 과자와 빵. 홀케이크와 시즌 케이크는 미리 예약하고 원하는 시간에 찾아가세요.</p>
+    <p class="note" id="hoursText"></p>
+    <div class="cta">
+      <a class="btn bx" id="mapBtn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>길찾기</a>
+      <a class="btn nv" href="https://instagram.com/la_base_official" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>인스타그램</a>
+      <a class="btn full" href="#order">케이크 픽업 예약하기</a>
+    </div>
+  </section>
+
+  <section class="block" id="order">
+    <h2 class="h2"><span class="fr">Commande</span>케이크 픽업 예약</h2>
+    <p class="desc">케이크를 고르고 픽업 날짜와 시간을 정해주세요. 정리된 예약서를 DM으로 보내주시면 확인 후 확정 답장을 드려요.</p>
+
+    <div class="cakes" id="cakes" role="radiogroup" aria-label="케이크 선택"></div>
+
+    <form class="form" id="form" novalidate>
+      <div class="field" id="sizeField">
+        <label for="size">사이즈</label>
+        <select id="size"></select>
+      </div>
+      <div class="field">
+        <label for="date">픽업 날짜</label>
+        <input type="date" id="date" required>
+        <p class="hint" id="dateHint"></p>
+        <p class="err" id="dateErr" role="alert"></p>
+      </div>
+      <div class="field">
+        <span class="lab" id="slotLab">픽업 시간대</span>
+        <div class="slots" role="radiogroup" aria-labelledby="slotLab" id="slots"></div>
+      </div>
+      <div class="two">
+        <div class="field"><span class="lab" id="qtyLab">수량</span>
+          <div class="qty" aria-labelledby="qtyLab"><button type="button" id="minus" aria-label="수량 줄이기">−</button><output id="qty">1개</output><button type="button" id="plus" aria-label="수량 늘리기">+</button></div>
+        </div>
+        <div class="field"><label for="name">예약자 이름</label><input id="name" autocomplete="name" placeholder="이름"></div>
+      </div>
+      <div class="field"><label for="phone">연락처</label><input id="phone" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000"></div>
+      <div class="field"><label for="letter">레터링 <span style="font-weight:400;color:var(--mute)">(선택 · 15자 이내)</span></label><input id="letter" maxlength="15" placeholder="Joyeux Noël"></div>
+      <div class="field"><label for="memo">요청사항</label><textarea id="memo" placeholder="초 개수, 이동 시간 등"></textarea></div>
+      <p class="err" id="formErr" role="alert"></p>
+    </form>
+
+    <div class="ticket" aria-live="polite">
+      <h3>Votre commande</h3>
+      <pre id="summary"></pre>
+      <div class="acts">
+        <button class="copy" id="copyBtn" type="button">예약서 복사</button>
+        <button class="send" id="sendBtn" type="button">DM으로 보내기</button>
+      </div>
+      <p class="warn">DM으로 보낸 뒤 확정 답장을 받아야 예약이 완료돼요.</p>
+    </div>
+  </section>
+
+  <section class="block" id="care">
+    <h2 class="h2"><span class="fr">Conservation</span>보관 방법과 주의사항</h2>
+    <div class="care" id="careList"></div>
+  </section>
+
+  <section class="block" id="visit">
+    <h2 class="h2"><span class="fr">Accès</span>오시는 길</h2>
+    <div class="visit">
+      <p class="addr">서울 마포구 월드컵로13길 19-23</p>
+      <dl>
+        <div><dt>영업</dt><dd id="hoursText2"></dd></div>
+        <div><dt>픽업</dt><dd>예약한 시간대에 매장 카운터에서 예약자 이름을 말씀해 주세요</dd></div>
+        <div><dt>주차</dt><dd>전용 주차 공간이 없어요. 케이크 픽업 시 잠시 정차만 가능한지 DM으로 문의해 주세요</dd></div>
+        <div><dt>인스타</dt><dd><a href="https://instagram.com/la_base_official" target="_blank" rel="noopener"><u>@la_base_official</u></a></dd></div>
+      </dl>
+      <div class="cta">
+        <a class="btn bx" id="mapBtn2" target="_blank" rel="noopener">네이버 지도</a>
+        <a class="btn nv" href="https://ig.me/m/la_base_official" target="_blank" rel="noopener">DM 문의</a>
+      </div>
+    </div>
+  </section>
+
+  <footer><b>La Base</b>라바즈 · 서울 마포구 월드컵로13길 19-23<br>© 2026 La Base</footer>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+/* ==========================================================
+   사장님 수정 영역
+   - deadline: 예약 마감일(YYYY-MM-DD). null이면 상시 예약
+   - pickupFrom / pickupTo: 픽업 가능 기간. null이면 제한 없음
+   - leadDays: 최소 며칠 전에 예약해야 하는지
+   - sizes: [이름, 가격(null이면 "매장 확인")]
+   ========================================================== */
+const CAKES = [
+  { id:"noel", name:"뷔슈 드 노엘", fr:"Bûche de Noël", desc:"크리스마스 시즌 한정 통나무 케이크", color:"#5A3A2E",
+    deadline:"2026-12-20", pickupFrom:"2026-12-22", pickupTo:"2026-12-25", leadDays:2,
+    sizes:[["기본 (2~3인)",null],["라지 (4~6인)",null]] },
+  { id:"fraisier", name:"프레지에", fr:"Fraisier", desc:"딸기와 바닐라 무슬린 크림", color:"#D9566B",
+    deadline:null, pickupFrom:null, pickupTo:null, leadDays:3,
+    sizes:[["1호",null],["2호",null]] },
+  { id:"chocolat", name:"앙트르메 쇼콜라", fr:"Entremets au chocolat", desc:"다크 초콜릿 무스와 헤이즐넛 크런치", color:"#3A2621",
+    deadline:null, pickupFrom:null, pickupTo:null, leadDays:3,
+    sizes:[["1호",null],["2호",null]] },
+  { id:"galette", name:"갈레트 데 루아", fr:"Galette des Rois", desc:"새해 시즌 아몬드 크림 파이 · 페브 포함", color:"#D7A659",
+    deadline:"2027-01-08", pickupFrom:"2027-01-03", pickupTo:"2027-01-12", leadDays:2,
+    sizes:[["6인용",null]] },
+];
+const SLOTS = ["11:00 – 13:00","13:00 – 15:00","15:00 – 17:00","17:00 – 19:00"];
+const CARE = [
+  { i:"fridge", t:"받은 뒤 바로 냉장 보관", d:"생크림과 무스 케이크는 0~5℃ 냉장고에 넣어주세요. 냉동은 식감이 달라져요." },
+  { i:"clock",  t:"상온은 1시간 이내", d:"이동 시간이 1시간을 넘으면 예약할 때 알려주세요. 보냉 포장을 해드려요." },
+  { i:"level",  t:"상자는 수평으로", d:"차에서는 무릎 위보다 평평한 바닥에 두는 편이 안전해요. 급정거에 주의해 주세요." },
+  { i:"spoon",  t:"먹기 15분 전에 꺼내기", d:"살짝 냉기가 빠졌을 때 크림의 풍미가 가장 좋아요. 당일에서 다음 날까지 드시는 걸 권해요." },
+  { i:"alert",  t:"알레르기 안내", d:"우유, 계란, 밀, 견과류를 사용하는 주방이에요. 알레르기가 있다면 요청사항에 적어주세요." },
+];
+const HOURS_TEXT = "영업시간과 휴무는 인스타그램 공지에서 확인해 주세요";
+const INSTA = "la_base_official";
+const MAP = "https://map.naver.com/p/search/" + encodeURIComponent("라바즈 월드컵로13길 19-23");
+/* ===== 수정 영역 끝 ===== */
+
+const $ = id => document.getElementById(id);
+$("mapBtn").href = MAP; $("mapBtn2").href = MAP;
+$("hoursText").textContent = HOURS_TEXT; $("hoursText2").textContent = HOURS_TEXT;
+
+const pad = n => String(n).padStart(2,"0");
+const kst = new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Seoul"}));
+const today = new Date(kst.getFullYear(), kst.getMonth(), kst.getDate());
+const parse = s => { const [y,m,d] = s.split("-").map(Number); return new Date(y, m-1, d); };
+const iso = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const addDays = (d,n) => new Date(d.getFullYear(), d.getMonth(), d.getDate()+n);
+const daysBetween = (a,b) => Math.round((b - a) / 86400000);
+const kdate = d => `${d.getMonth()+1}월 ${d.getDate()}일 (${"일월화수목금토"[d.getDay()]})`;
+
+function cakeState(c){
+  if (!c.deadline) return { cls:"always", label:`${c.leadDays}일 전 예약`, open:true };
+  const left = daysBetween(today, parse(c.deadline));
+  if (left < 0) return { cls:"closed", label:"예약 마감", open:false };
+  if (left === 0) return { cls:"soon", label:"오늘 마감", open:true };
+  return { cls: left <= 3 ? "soon" : "", label:`마감 D-${left}`, open:true };
+}
+const CICON = c => `<svg viewBox="0 0 50 50" aria-hidden="true"><ellipse cx="25" cy="36" rx="20" ry="6" fill="#E6D8BD"/><path d="M7 22h36v14H7z" fill="${c.color}"/><ellipse cx="25" cy="22" rx="18" ry="6" fill="#FFFBF3"/><circle cx="25" cy="16" r="3" fill="#6B1C2A"/></svg>`;
+
+$("cakes").innerHTML = CAKES.map((c,i) => {
+  const s = cakeState(c);
+  const win = c.pickupFrom ? `픽업 ${parse(c.pickupFrom).getMonth()+1}/${parse(c.pickupFrom).getDate()} – ${parse(c.pickupTo).getMonth()+1}/${parse(c.pickupTo).getDate()}` : "상시 예약";
+  return `<div class="cake"><input type="radio" name="cake" id="c-${c.id}" value="${c.id}" ${s.open ? "" : "disabled"}>
+    <label for="c-${c.id}"><span class="pic" style="background:${c.color}22">${CICON(c)}</span>
+    <span><b>${c.name}</b><span class="frn">${c.fr}</span><small>${c.desc}</small><small>${win} · ${c.sizes.map(z => z[1] ? z[0]+" "+z[1].toLocaleString("ko-KR")+"원" : z[0]).join(" / ")}${c.sizes.some(z => !z[1]) ? " · 가격 매장 확인" : ""}</small></span></label>
+    <span class="dday ${s.cls}">${s.label}</span></div>`;
+}).join("");
+const firstOpen = CAKES.find(c => cakeState(c).open);
+if (firstOpen) $("c-" + firstOpen.id).checked = true;
+
+$("slots").innerHTML = SLOTS.map((s,i) => `<input type="radio" name="slot" id="s${i}" value="${s}" ${i===1?"checked":""}><label for="s${i}">${s}</label>`).join("");
+
+let qty = 1;
+const setQty = v => { qty = Math.max(1, Math.min(5, v)); $("qty").textContent = `${qty}개`; update(); };
+$("minus").onclick = () => setQty(qty-1); $("plus").onclick = () => setQty(qty+1);
+
+const current = () => CAKES.find(c => c.id === (document.querySelector('input[name="cake"]:checked') || {}).value);
+
+function syncCake(){
+  const c = current(); if (!c) return;
+  $("size").innerHTML = c.sizes.map(z => `<option>${z[0]}</option>`).join("");
+  let min = addDays(today, c.leadDays);
+  if (c.pickupFrom && parse(c.pickupFrom) > min) min = parse(c.pickupFrom);
+  $("date").min = iso(min);
+  $("date").max = c.pickupTo || "";
+  if ($("date").value && ($("date").value < $("date").min || ($("date").max && $("date").value > $("date").max))) $("date").value = "";
+  $("dateHint").textContent = c.pickupTo ? `${kdate(min)}부터 ${kdate(parse(c.pickupTo))}까지 픽업할 수 있어요.` : `${kdate(min)}부터 픽업할 수 있어요. (${c.leadDays}일 전 예약)`;
+  update();
+}
+function dateError(){
+  const c = current(), v = $("date").value;
+  if (!v) return "";
+  if (v < $("date").min) return `${kdate(parse($("date").min))}부터 고를 수 있어요.`;
+  if (c.pickupTo && v > c.pickupTo) return `이 케이크는 ${kdate(parse(c.pickupTo))}까지만 픽업할 수 있어요.`;
+  return "";
+}
+function update(){
+  const c = current();
+  if (!c){ $("summary").textContent = "지금 예약할 수 있는 케이크가 없어요. 인스타그램 공지를 확인해 주세요."; return; }
+  $("dateErr").textContent = dateError();
+  const d = $("date").value ? kdate(parse($("date").value)) : "날짜를 골라주세요";
+  const slot = (document.querySelector('input[name="slot"]:checked') || {}).value || "";
+  const lines = [
+    `[La Base 케이크 픽업 예약]`,
+    `케이크: ${c.name} (${c.fr})`,
+    `사이즈: ${$("size").value} × ${qty}개`,
+    `픽업: ${d} ${slot}`,
+    `예약자: ${$("name").value.trim() || "-"} / ${$("phone").value.trim() || "-"}`,
+  ];
+  if ($("letter").value.trim()) lines.push(`레터링: ${$("letter").value.trim()}`);
+  if ($("memo").value.trim()) lines.push(`요청사항: ${$("memo").value.trim()}`);
+  $("summary").textContent = lines.join("\n");
+}
+$("cakes").addEventListener("change", syncCake);
+$("form").addEventListener("input", update);
+$("form").addEventListener("change", update);
+$("form").addEventListener("submit", e => e.preventDefault());
+syncCake();
+
+function validate(){
+  const miss = [];
+  if (!current()) miss.push("케이크");
+  if (!$("date").value || dateError()) miss.push("픽업 날짜");
+  if (!$("name").value.trim()) miss.push("예약자 이름");
+  if (!$("phone").value.trim()) miss.push("연락처");
+  $("formErr").textContent = miss.length ? `${miss.join(", ")}을(를) 확인해 주세요.` : "";
+  if (miss.length){ $("form").scrollIntoView({behavior:"smooth", block:"start"}); return false; }
+  return true;
+}
+const toast = m => { $("toast").textContent = m; $("toast").classList.add("show"); setTimeout(() => $("toast").classList.remove("show"), 1900); };
+async function copy(t){ try { await navigator.clipboard.writeText(t); return true; } catch { return false; } }
+$("copyBtn").onclick = async () => { if (!validate()) return; toast(await copy($("summary").textContent) ? "예약서를 복사했어요" : "길게 눌러 직접 복사해 주세요"); };
+$("sendBtn").onclick = async () => {
+  if (!validate()) return;
+  const ok = await copy($("summary").textContent);
+  toast(ok ? "복사했어요. DM 창에 붙여넣어 주세요" : "예약서를 직접 복사해 주세요");
+  setTimeout(() => window.open(`https://ig.me/m/${INSTA}`, "_blank", "noopener"), 600);
+};
+
+const CI = {
+  fridge:'<rect x="6" y="3" width="12" height="18" rx="2"/><path d="M6 10h12M9 6v2M9 13v3"/>',
+  clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  level:'<rect x="3" y="9" width="18" height="6" rx="1"/><circle cx="12" cy="12" r="1.6"/>',
+  spoon:'<ellipse cx="12" cy="7" rx="3.5" ry="4.5"/><path d="M12 11.5V21"/>',
+  alert:'<path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17h.01"/>',
+};
+$("careList").innerHTML = CARE.map(c => `<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${CI[c.i]}</svg><span><b>${c.t}</b><p>${c.d}</p></span></div>`).join("");
+</script>
+</body>
+</html>
