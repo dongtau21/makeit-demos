@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>말라카이트 젤라또샵 · 망원동</title>
+<meta name="description" content="망원로8길 60 말라카이트 젤라또샵. 오늘의 젤라또 라인업, 알레르기 성분, 컵 · 콘 · 파인트 안내.">
+<meta name="theme-color" content="#0E5C44">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+<style>
+:root{--mal:#0E5C44;--mal2:#16805D;--mint:#9FE0C4;--pale:#DDF4E8;--cream:#FFFBF2;--ink:#133328;--lemon:#F4E36B;--berry:#E8577A;--mute:#5F7A6F}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Pretendard Variable",Pretendard,"Noto Sans KR",system-ui,sans-serif;background:#CFE9DC;color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;word-break:keep-all}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--lemon);outline-offset:2px;border-radius:8px}
+.jua{font-family:"Jua",sans-serif;font-weight:400}
+.app{max-width:440px;margin:0 auto;background:var(--cream);min-height:100vh;overflow:hidden;padding-bottom:20px}
+@media(min-width:480px){.app{box-shadow:0 30px 80px rgba(14,92,68,.25)}}
+
+.hero{background:var(--mal);color:var(--cream);padding:22px 20px 30px;position:relative;overflow:hidden}
+.hero .stone{position:absolute;right:-90px;top:-70px;width:300px;height:300px;border-radius:50%;
+  background:repeating-radial-gradient(circle at 40% 60%,#0E5C44 0 9px,#16805D 9px 15px,#1E9A70 15px 19px,#0B4B37 19px 27px);opacity:.75}
+.hero .top{display:flex;justify-content:space-between;align-items:center;font-size:13px;position:relative}
+.hero .top a{display:flex;align-items:center;gap:6px;opacity:.9}
+.hero h1{font-family:"Jua",sans-serif;font-weight:400;font-size:52px;line-height:1.05;margin-top:70px;position:relative}
+.hero h1 small{display:block;font-family:"Pretendard Variable",sans-serif;font-size:14px;font-weight:600;color:var(--mint);margin-top:10px}
+.hero .lead{margin-top:16px;font-size:16px;max-width:18em;position:relative;color:#E7F6EE}
+.status{margin-top:18px;display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);padding:8px 14px;border-radius:999px;font-size:13px;position:relative}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--lemon)}
+.cta{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px;position:relative}
+.btn{height:52px;border-radius:16px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:700;font-size:15px}
+.btn svg{width:17px;height:17px}
+.btn.lemon{background:var(--lemon);color:var(--ink)}
+.btn.ghost{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3)}
+
+section.block{padding:38px 18px 0}
+.h2{font-family:"Jua",sans-serif;font-weight:400;font-size:30px;line-height:1.2;color:var(--mal)}
+.desc{font-size:14px;color:var(--mute);margin-top:6px}
+
+.filters{display:flex;gap:6px;overflow-x:auto;margin:16px -18px 0;padding:0 18px 4px;scrollbar-width:none}
+.filters::-webkit-scrollbar{display:none}
+.filters button{flex:none;height:38px;padding:0 15px;border-radius:999px;background:var(--pale);font-size:14px;font-weight:600;color:var(--mal)}
+.filters button[aria-pressed="true"]{background:var(--mal);color:var(--cream)}
+.toggle{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:14px;color:var(--mute)}
+.toggle input{width:18px;height:18px;accent-color:var(--mal)}
+
+.lineup{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.flavor{background:#fff;border-radius:22px;padding:14px;position:relative;border:1.5px solid #E3F1E9;display:flex;flex-direction:column}
+.scoop{width:64px;height:64px;margin:4px auto 10px;position:relative}
+.scoop b{position:absolute;left:4px;right:4px;top:0;height:46px;border-radius:50% 50% 42% 42%}
+.scoop b::after{content:"";position:absolute;left:-4px;right:-4px;bottom:-6px;height:14px;border-radius:7px;background:inherit;filter:brightness(.94)}
+.scoop span{position:absolute;left:14px;right:14px;bottom:0;height:16px;background:#E9C98F;clip-path:polygon(0 0,100% 0,50% 100%)}
+.flavor h3{font-size:15px;line-height:1.35;text-align:center}
+.flavor .en{font-size:11px;color:var(--mute);text-align:center}
+.flavor .desc2{font-size:12px;color:#4C6A5E;text-align:center;margin-top:6px;flex:1}
+.badges{position:absolute;top:10px;left:10px;display:flex;flex-direction:column;gap:3px;align-items:flex-start}
+.badge{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px}
+.b-sig{background:var(--mal);color:var(--cream)}
+.b-new{background:var(--lemon);color:var(--ink)}
+.b-out{background:#3A3A3A;color:#fff}
+.allergy{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin-top:10px}
+.allergy span{font-size:11px;border:1px solid #F3C3CF;color:#B23A5A;padding:1px 7px;border-radius:6px}
+.allergy .none{border-color:var(--pale);color:var(--mal)}
+.flavor.out{opacity:.55}
+.flavor.out .scoop{filter:grayscale(1)}
+.empty{grid-column:1/-1;text-align:center;padding:30px 10px;color:var(--mute);font-size:14px;background:#fff;border-radius:18px}
+.legend{margin-top:14px;font-size:12px;color:var(--mute);background:var(--pale);border-radius:14px;padding:12px 14px}
+
+.prices{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.pc{background:var(--pale);border-radius:20px;padding:16px;position:relative}
+.pc.big{grid-column:1/-1;background:var(--mal);color:var(--cream);display:flex;align-items:center;gap:16px}
+.pc svg{width:44px;height:44px}
+.pc h3{font-family:"Jua",sans-serif;font-weight:400;font-size:22px;margin-top:6px}
+.pc.big h3{margin-top:0}
+.pc p{font-size:13px;opacity:.8}
+.pc .won{margin-top:8px;font-weight:700;font-size:15px}
+
+.visit{margin-top:16px;background:#fff;border-radius:22px;padding:20px;border:1.5px solid #E3F1E9}
+.visit .addr{font-size:18px;font-weight:700}
+.visit dl{margin-top:10px}
+.visit dl div{display:flex;gap:14px;padding:12px 0;border-top:1px dashed #D5E9DF;font-size:14px}
+.visit dt{width:56px;color:var(--mute);flex:none}
+.visit .cta{margin-top:14px}
+.visit .btn.ghost{background:var(--pale);border:0;color:var(--mal)}
+.visit .btn.lemon{background:var(--mal);color:var(--cream)}
+footer{padding:40px 18px 24px;text-align:center;font-size:12px;color:var(--mute)}
+footer b{display:block;font-family:"Jua",sans-serif;font-weight:400;font-size:24px;color:var(--mal)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="app">
+  <section class="hero">
+    <div class="stone" aria-hidden="true"></div>
+    <div class="top"><span class="jua" style="font-size:17px">malachite</span><a href="https://instagram.com/malachite.gelatoshop" target="_blank" rel="noopener">@malachite.gelatoshop</a></div>
+    <h1>말라카이트<br>젤라또샵<small>망원동 망원로8길 60</small></h1>
+    <p class="lead">매일 아침 만드는 젤라또. 오늘 어떤 맛이 나와 있는지 먼저 확인하고 오세요.</p>
+    <p class="status"><i></i><span id="todayLabel"></span></p>
+    <div class="cta">
+      <a class="btn lemon" id="mapBtn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>길찾기</a>
+      <a class="btn ghost" href="https://instagram.com/malachite.gelatoshop" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>인스타그램</a>
+    </div>
+  </section>
+
+  <section class="block" id="lineup">
+    <h2 class="h2">오늘의 젤라또</h2>
+    <p class="desc" id="lineupDesc"></p>
+    <div class="filters" id="filters" role="group" aria-label="맛 카테고리"></div>
+    <label class="toggle"><input type="checkbox" id="hideOut"> 지금 먹을 수 있는 맛만 보기</label>
+    <div class="lineup" id="grid" aria-live="polite"></div>
+    <p class="legend">빨간 표시는 알레르기 유발 성분이에요. 같은 쇼케이스에서 덜어내기 때문에 미량 섞일 수 있으니, 알레르기가 심하다면 주문할 때 꼭 말씀해 주세요.</p>
+  </section>
+
+  <section class="block" id="price">
+    <h2 class="h2">컵 · 콘 · 파인트</h2>
+    <p class="desc">가격은 매장 메뉴판을 기준으로 해요.</p>
+    <div class="prices" id="prices"></div>
+  </section>
+
+  <section class="block" id="visit">
+    <h2 class="h2">오시는 길</h2>
+    <div class="visit">
+      <p class="addr">서울 마포구 망원로8길 60, 1층</p>
+      <dl>
+        <div><dt>영업</dt><dd id="hoursText"></dd></div>
+        <div><dt>주차</dt><dd>전용 주차장이 없어요. 망원시장 인근 공영주차장을 이용해 주세요</dd></div>
+        <div><dt>포장</dt><dd>파인트는 보냉백에 담아드려요. 이동 시간을 알려주세요</dd></div>
+      </dl>
+      <div class="cta">
+        <a class="btn lemon" id="mapBtn2" target="_blank" rel="noopener">네이버 지도</a>
+        <a class="btn ghost" href="https://ig.me/m/malachite.gelatoshop" target="_blank" rel="noopener">DM 문의</a>
+      </div>
+    </div>
+  </section>
+
+  <footer><b>malachite</b>말라카이트 젤라또샵 · 서울 마포구 망원로8길 60 1층<br>© 2026 malachite gelatoshop</footer>
+</div>
+
+<script>
+/* ==========================================================
+   사장님 수정 영역 — 매일 아래 LINEUP만 고치면 돼요
+   badge: "signature" | "new" | "soldout"  (여러 개 가능)
+   category: CATEGORIES에 있는 이름 중 하나
+   allergens: ["우유","견과","대두","밀","계란"] 등, 없으면 []
+   color: 젤라또 색 (스쿱 그림 색)
+   ========================================================== */
+const CATEGORIES = ["밀크", "과일 · 소르베", "견과 · 초코", "시즌"];
+const LINEUP = [
+  { name:"말라카이트 피스타치오", en:"Pistachio", category:"견과 · 초코", color:"#A9C77A", badge:["signature"], allergens:["우유","견과"], desc:"진하게 볶은 피스타치오" },
+  { name:"우유 젤라또", en:"Fior di latte", category:"밀크", color:"#FBF6EA", badge:["signature"], allergens:["우유"], desc:"우유 본연의 단맛" },
+  { name:"레몬 바질 소르베", en:"Lemon basil", category:"과일 · 소르베", color:"#F2EA9C", badge:["new"], allergens:[], desc:"상큼하고 산뜻하게" },
+  { name:"딸기 요거트", en:"Strawberry yogurt", category:"과일 · 소르베", color:"#F4A3B5", badge:[], allergens:["우유"], desc:"새콤한 딸기와 요거트" },
+  { name:"다크 초콜릿", en:"Dark chocolate", category:"견과 · 초코", color:"#5B3A2C", badge:["soldout"], allergens:["우유","대두"], desc:"카카오 함량 높은 쌉쌀함" },
+  { name:"흑임자", en:"Black sesame", category:"밀크", color:"#6E6A66", badge:[], allergens:["우유"], desc:"고소한 흑임자" },
+  { name:"유자 소르베", en:"Yuja sorbet", category:"시즌", color:"#F6CF5B", badge:["new"], allergens:[], desc:"겨울 한정 시즌 맛" },
+  { name:"솔티 캐러멜", en:"Salted caramel", category:"밀크", color:"#D4A06A", badge:[], allergens:["우유"], desc:"단짠의 균형" },
+];
+const PRICES = [
+  { type:"cup",  name:"컵", sub:"1~2가지 맛", price:null },
+  { type:"cone", name:"콘", sub:"1~2가지 맛", price:null },
+  { type:"pint", name:"파인트 포장", sub:"최대 3가지 맛 · 보냉백 포장", price:null },
+];
+const HOURS_TEXT = "영업시간과 휴무는 인스타그램 공지에서 확인해 주세요";
+const MAP = "https://map.naver.com/p/search/" + encodeURIComponent("말라카이트 젤라또샵 망원로8길 60");
+/* ===== 수정 영역 끝 ===== */
+
+const $ = id => document.getElementById(id);
+$("mapBtn").href = MAP; $("mapBtn2").href = MAP;
+$("hoursText").textContent = HOURS_TEXT;
+
+const now = new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Seoul"}));
+$("todayLabel").textContent = `${now.getMonth()+1}월 ${now.getDate()}일 (${"일월화수목금토"[now.getDay()]}) 라인업`;
+const avail = LINEUP.filter(f => !f.badge.includes("soldout")).length;
+$("lineupDesc").textContent = `오늘은 ${LINEUP.length}가지 맛 중 ${avail}가지를 맛볼 수 있어요. 맛은 그날 상황에 따라 바뀌어요.`;
+
+const BADGE = { signature:["b-sig","시그니처"], new:["b-new","NEW"], soldout:["b-out","솔드아웃"] };
+let cat = "전체";
+$("filters").innerHTML = ["전체", ...CATEGORIES].map(c => `<button aria-pressed="${c===cat}" data-c="${c}">${c}</button>`).join("");
+$("filters").addEventListener("click", e => {
+  const c = e.target.dataset.c; if (!c) return;
+  cat = c; document.querySelectorAll("#filters button").forEach(b => b.setAttribute("aria-pressed", b.dataset.c === c)); render();
+});
+$("hideOut").addEventListener("change", render);
+
+function render(){
+  const list = LINEUP.filter(f => (cat === "전체" || f.category === cat) && !($("hideOut").checked && f.badge.includes("soldout")));
+  if (!list.length){ $("grid").innerHTML = `<p class="empty">이 카테고리는 오늘 준비된 맛이 없어요.<br>다른 카테고리를 눌러보세요.</p>`; return; }
+  $("grid").innerHTML = list.map(f => {
+    const out = f.badge.includes("soldout");
+    return `<article class="flavor ${out ? "out" : ""}">
+      <div class="badges">${f.badge.map(b => `<span class="badge ${BADGE[b][0]}">${BADGE[b][1]}</span>`).join("")}</div>
+      <div class="scoop" aria-hidden="true"><b style="background:${f.color}"></b><span></span></div>
+      <h3>${f.name}</h3><p class="en">${f.en}</p><p class="desc2">${f.desc}</p>
+      <div class="allergy" aria-label="알레르기 유발 성분">${f.allergens.length ? f.allergens.map(a => `<span>${a}</span>`).join("") : `<span class="none">알레르기 성분 없음</span>`}</div>
+    </article>`;
+  }).join("");
+}
+render();
+
+const PICON = {
+  cup:'<path d="M10 20h24l-3 18H13z" fill="#FFFBF2" stroke="#0E5C44" stroke-width="2"/><path d="M12 20c0-7 5-11 10-11s10 4 10 11" fill="#9FE0C4" stroke="#0E5C44" stroke-width="2"/>',
+  cone:'<path d="M14 22h16l-8 20z" fill="#E9C98F" stroke="#0E5C44" stroke-width="2"/><circle cx="22" cy="16" r="9" fill="#F4A3B5" stroke="#0E5C44" stroke-width="2"/>',
+  pint:'<path d="M12 12h20l-2 28H14z" fill="#FFFBF2" stroke="#FFFBF2" stroke-width="2"/><path d="M11 12h22" stroke="#F4E36B" stroke-width="4" stroke-linecap="round"/><path d="M15 24h14" stroke="#0E5C44" stroke-width="2"/>',
+};
+$("prices").innerHTML = PRICES.map(p => `<div class="pc ${p.type === "pint" ? "big" : ""}"><svg viewBox="0 0 44 44" aria-hidden="true">${PICON[p.type]}</svg><div><h3>${p.name}</h3><p>${p.sub}</p><p class="won">${p.price ? p.price.toLocaleString("ko-KR") + "원" : "가격 매장 확인"}</p></div></div>`).join("");
+</script>
+</body>
+</html>
