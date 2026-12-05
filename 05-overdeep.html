@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>OVERDEEP 오버딥 · Yeonnam rooftop bakery cafe</title>
+<meta name="description" content="연남동 해양 테마 루프탑 베이커리 카페 오버딥. 한국어 · English · 日本語 · 中文 안내.">
+<meta name="theme-color" content="#04223B">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;800&family=Noto+Sans+SC:wght@400;600;800&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--abyss:#031726;--deep:#04223B;--ocean:#0A4870;--tide:#1F7FA6;--aqua:#6FD8D2;--foam:#EAF6F7;--white:#FFFFFF;--mist:#9DB9C9;--ink:#0B2236}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Pretendard Variable",Pretendard,"Noto Sans KR",system-ui,sans-serif;background:#021320;color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;word-break:keep-all}
+html:lang(ja) body{font-family:"Noto Sans JP","Pretendard Variable",sans-serif;word-break:normal;line-break:strict}
+html:lang(zh) body{font-family:"Noto Sans SC","Pretendard Variable",sans-serif;word-break:normal}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--aqua);outline-offset:3px;border-radius:6px}
+.app{max-width:440px;margin:0 auto;background:var(--foam);min-height:100vh;padding-bottom:20px;overflow:hidden}
+
+/* language */
+.lang{position:sticky;top:0;z-index:10;background:rgba(3,23,38,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:10px 12px;display:flex;align-items:center;gap:8px}
+.lang svg{width:18px;height:18px;color:var(--aqua);flex:none;margin-left:4px}
+.lang .seg{flex:1;display:grid;grid-template-columns:repeat(4,1fr);background:rgba(255,255,255,.08);border-radius:12px;padding:3px}
+.lang button{height:36px;border-radius:9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang button[aria-pressed="true"]{background:var(--aqua);color:var(--abyss)}
+
+/* hero */
+.hero{background:linear-gradient(180deg,#0E5D86 0%,var(--ocean) 30%,var(--deep) 70%,var(--abyss) 100%);color:var(--white);padding:40px 22px 34px;position:relative}
+.hero .waves{position:absolute;left:0;right:0;top:0;height:60px;opacity:.5}
+.hero .word{font-family:"Unbounded",sans-serif;font-weight:700;font-size:46px;letter-spacing:-.02em;line-height:1;margin-top:26px;position:relative}
+.hero .sub{font-size:14px;color:var(--aqua);margin-top:10px;font-weight:600}
+.hero .lead{font-size:18px;line-height:1.6;margin-top:22px;max-width:19em}
+.hero .facts{margin-top:22px;display:flex;flex-direction:column;gap:6px;font-size:14px;color:#C7DCE6}
+.hero .facts span{display:flex;gap:8px;align-items:flex-start}
+.hero .facts svg{width:16px;height:16px;flex:none;margin-top:3px;color:var(--aqua)}
+.bubbles{position:absolute;right:18px;top:150px;width:70px;height:140px;pointer-events:none}
+.bubbles i{position:absolute;border:1.5px solid rgba(111,216,210,.55);border-radius:50%}
+.cta{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:26px;position:relative}
+.btn{height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:700;font-size:15px}
+.btn svg{width:17px;height:17px}
+.btn.aqua{background:var(--aqua);color:var(--abyss)}
+.btn.glass{background:rgba(255,255,255,.1);color:var(--white);border:1px solid rgba(255,255,255,.22)}
+
+section.block{padding:44px 20px 0}
+.h2{font-size:25px;font-weight:800;line-height:1.3;color:var(--deep);letter-spacing:-.01em}
+.desc{font-size:14px;color:#4D6B7E;margin-top:6px}
+
+/* depth gauge floors */
+.gauge{margin-top:20px;display:grid;grid-template-columns:30px 1fr;gap:12px}
+.gauge .scale{border-radius:15px;background:linear-gradient(180deg,#BFEFF0 0%,#4FB6C9 35%,#0A4870 75%,#031726 100%);position:relative}
+.gauge .scale i{position:absolute;left:6px;right:6px;height:2px;background:rgba(255,255,255,.6);border-radius:2px}
+.floors{display:flex;flex-direction:column;gap:10px}
+.floor{border-radius:18px;padding:18px;color:var(--white)}
+.floor:nth-child(1){background:#2D93B0}
+.floor:nth-child(2){background:#0E5A86}
+.floor:nth-child(3){background:#063353}
+.floor .fh{display:flex;justify-content:space-between;align-items:baseline}
+.floor b{font-family:"Unbounded",sans-serif;font-size:22px;font-weight:700}
+.floor .tag{font-size:12px;background:rgba(255,255,255,.16);padding:3px 10px;border-radius:999px}
+.floor h3{font-size:16px;margin-top:8px}
+.floor p{font-size:14px;color:#D4E8F0;margin-top:4px}
+
+.manners{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.manner{background:var(--white);border-radius:16px;padding:16px 14px;border:1px solid #D3E6EB}
+.manner svg{width:28px;height:28px;color:var(--tide)}
+.manner h4{font-size:15px;margin-top:10px;color:var(--deep);line-height:1.4}
+.manner p{font-size:13px;color:#56717F;margin-top:4px}
+
+/* menu */
+.mlist{margin-top:14px;background:var(--white);border-radius:18px;padding:4px 16px}
+.mrow{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:14px 0;border-bottom:1px solid #E1EEF1}
+.mrow:last-child{border-bottom:0}
+.mrow b{font-size:15px;color:var(--deep)}
+.mrow small{display:block;font-size:13px;color:#5E7A88;font-weight:400}
+.mrow em{font-style:normal;font-size:12px;color:var(--tide);white-space:nowrap}
+.mcat{font-size:13px;font-weight:700;color:var(--tide);margin:20px 0 0}
+
+.visit{background:var(--deep);color:var(--white);border-radius:20px;padding:20px;margin-top:16px}
+.visit .addr{font-size:17px;font-weight:700;line-height:1.5}
+.visit dl{margin-top:12px}
+.visit dl div{display:flex;gap:14px;padding:12px 0;border-top:1px solid rgba(255,255,255,.12);font-size:14px}
+.visit dt{width:72px;flex:none;color:var(--mist)}
+.visit .cta{margin-top:14px}
+footer{padding:40px 20px 24px;font-size:12px;color:#5E7A88;text-align:center}
+footer b{display:block;font-family:"Unbounded",sans-serif;font-size:20px;color:var(--deep);margin-bottom:4px}
+@media (prefers-reduced-motion:no-preference){
+  .bubbles i{animation:rise 7s linear infinite}
+  @keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(-120px);opacity:0}}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="lang" role="group" aria-label="Language">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>
+    <div class="seg">
+      <button data-lang="ko" aria-pressed="true">한국어</button>
+      <button data-lang="en" aria-pressed="false">English</button>
+      <button data-lang="ja" aria-pressed="false">日本語</button>
+      <button data-lang="zh" aria-pressed="false">中文</button>
+    </div>
+  </div>
+
+  <section class="hero">
+    <svg class="waves" viewBox="0 0 440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 Q 27.5 10 55 30 T 110 30 T 165 30 T 220 30 T 275 30 T 330 30 T 385 30 T 440 30" fill="none" stroke="#6FD8D2" stroke-width="1.5"/><path d="M0 44 Q 27.5 26 55 44 T 110 44 T 165 44 T 220 44 T 275 44 T 330 44 T 385 44 T 440 44" fill="none" stroke="#6FD8D2" stroke-width="1" opacity=".6"/></svg>
+    <div class="bubbles" aria-hidden="true"><i style="width:14px;height:14px;left:10px;bottom:0"></i><i style="width:8px;height:8px;left:40px;bottom:20px;animation-delay:2s"></i><i style="width:20px;height:20px;left:30px;bottom:-10px;animation-delay:4s"></i></div>
+    <h1 class="word">OVERDEEP</h1>
+    <p class="sub" data-i18n="heroSub"></p>
+    <p class="lead" data-i18n="heroLead"></p>
+    <div class="facts">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/></svg><span data-i18n="addr"></span></span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-i18n="hours"></span></span>
+    </div>
+    <div class="cta">
+      <a class="btn aqua" href="https://maps.app.goo.gl/ma2ZQwQB4WWDbun56" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-i18n="ctaMap"></span></a>
+      <a class="btn glass" href="https://instagram.com/overdeep_yeonnam" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>Instagram</a>
+    </div>
+  </section>
+
+  <section class="block" id="floors">
+    <h2 class="h2" data-i18n="floorsTitle"></h2>
+    <p class="desc" data-i18n="floorsDesc"></p>
+    <div class="gauge">
+      <div class="scale" aria-hidden="true"><i style="top:16%"></i><i style="top:50%"></i><i style="top:83%"></i></div>
+      <div class="floors" id="floorList"></div>
+    </div>
+  </section>
+
+  <section class="block" id="manners">
+    <h2 class="h2" data-i18n="mannersTitle"></h2>
+    <p class="desc" data-i18n="mannersDesc"></p>
+    <div class="manners" id="mannerList"></div>
+  </section>
+
+  <section class="block" id="menu">
+    <h2 class="h2" data-i18n="menuTitle"></h2>
+    <p class="desc" data-i18n="menuDesc"></p>
+    <div id="menuList"></div>
+  </section>
+
+  <section class="block" id="visit">
+    <h2 class="h2" data-i18n="visitTitle"></h2>
+    <div class="visit">
+      <p class="addr" data-i18n="addr"></p>
+      <dl>
+        <div><dt data-i18n="lHours"></dt><dd data-i18n="hours"></dd></div>
+        <div><dt data-i18n="lAccess"></dt><dd data-i18n="access"></dd></div>
+        <div><dt data-i18n="lParking"></dt><dd data-i18n="parking"></dd></div>
+        <div><dt>Instagram</dt><dd><a href="https://instagram.com/overdeep_yeonnam" target="_blank" rel="noopener"><u>@overdeep_yeonnam</u></a></dd></div>
+      </dl>
+      <div class="cta">
+        <a class="btn aqua" href="https://maps.app.goo.gl/ma2ZQwQB4WWDbun56" target="_blank" rel="noopener">Google Maps</a>
+        <a class="btn glass" href="https://ig.me/m/overdeep_yeonnam" target="_blank" rel="noopener" data-i18n="ctaDm"></a>
+      </div>
+    </div>
+  </section>
+
+  <footer><b>OVERDEEP</b><span data-i18n="addr"></span><br>© 2026 Overdeep</footer>
+</div>
+
+<script>
+/* ===== 사장님 수정 영역: 번역 문구 ===== */
+const T = {
+  ko:{
+    heroSub:"연남동 해양 테마 루프탑 베이커리 카페",
+    heroLead:"바다 깊은 곳에서 수면 위 루프탑까지. 갓 구운 빵과 함께 층마다 다른 바다를 만나보세요.",
+    addr:"서울 마포구 성미산로 149-8 2·3층",
+    hours:"영업시간은 인스타그램 공지에서 확인해 주세요",
+    ctaMap:"길찾기", ctaDm:"DM 문의",
+    floorsTitle:"층별 좌석 안내", floorsDesc:"위로 올라갈수록 수면에 가까워져요. 주문은 2층에서 해주세요.",
+    mannersTitle:"촬영 매너", mannersDesc:"모두가 편하게 머물 수 있도록 지켜주세요.",
+    menuTitle:"메뉴", menuDesc:"대표 메뉴 예시예요. 빵 라인업과 가격은 매장에서 확인해 주세요.",
+    catBakery:"베이커리", catDrink:"음료", price:"매장 확인",
+    visitTitle:"오시는 길", lHours:"영업시간", lAccess:"교통", lParking:"주차",
+    access:"연남동 성미산로 방향, 건물 2층 입구로 올라오세요",
+    parking:"전용 주차장이 없어요. 대중교통 이용을 권해요",
+  },
+  en:{
+    heroSub:"Ocean-themed rooftop bakery cafe in Yeonnam",
+    heroLead:"From the deep sea up to the surface on our rooftop. Fresh bread and a different ocean on every floor.",
+    addr:"2F–3F, 149-8 Seongmisan-ro, Mapo-gu, Seoul",
+    hours:"Please check our Instagram for today's hours",
+    ctaMap:"Directions", ctaDm:"Send a DM",
+    floorsTitle:"Seating by floor", floorsDesc:"The higher you go, the closer you get to the surface. Please order on 2F.",
+    mannersTitle:"Photo etiquette", mannersDesc:"Help everyone enjoy their stay.",
+    menuTitle:"Menu", menuDesc:"Sample of our signature items. Bread lineup and prices are available in store.",
+    catBakery:"Bakery", catDrink:"Drinks", price:"Ask in store",
+    visitTitle:"Getting here", lHours:"Hours", lAccess:"Access", lParking:"Parking",
+    access:"On Seongmisan-ro in Yeonnam. Take the stairs up to the 2F entrance",
+    parking:"No dedicated parking. Public transit is recommended",
+  },
+  ja:{
+    heroSub:"延南洞の海をテーマにしたルーフトップ・ベーカリーカフェ",
+    heroLead:"深い海の底から、水面のルーフトップまで。焼きたてのパンと一緒に、フロアごとに違う海を楽しんでください。",
+    addr:"ソウル市麻浦区城美山路149-8 2・3階",
+    hours:"営業時間はInstagramのお知らせをご確認ください",
+    ctaMap:"道順を見る", ctaDm:"DMで問い合わせ",
+    floorsTitle:"フロア別座席のご案内", floorsDesc:"上の階ほど水面に近づきます。ご注文は2階でお願いします。",
+    mannersTitle:"撮影マナー", mannersDesc:"皆さまが快適に過ごせるようご協力ください。",
+    menuTitle:"メニュー", menuDesc:"代表メニューの一例です。パンのラインナップと価格は店頭でご確認ください。",
+    catBakery:"ベーカリー", catDrink:"ドリンク", price:"店頭で確認",
+    visitTitle:"アクセス", lHours:"営業時間", lAccess:"交通", lParking:"駐車場",
+    access:"延南洞・城美山路沿い。建物2階の入口へお上がりください",
+    parking:"専用駐車場はありません。公共交通機関をご利用ください",
+  },
+  zh:{
+    heroSub:"延南洞海洋主题屋顶烘焙咖啡馆",
+    heroLead:"从深海一路来到海面上的屋顶。每一层都有不同的海洋，搭配现烤面包。",
+    addr:"首尔市麻浦区城美山路149-8 2·3层",
+    hours:"营业时间请查看Instagram公告",
+    ctaMap:"查看路线", ctaDm:"私信咨询",
+    floorsTitle:"各楼层座位指南", floorsDesc:"越往上越接近海面。请在2楼点餐。",
+    mannersTitle:"拍照礼仪", mannersDesc:"请一起维护舒适的空间。",
+    menuTitle:"菜单", menuDesc:"以下为代表菜单示例。面包种类和价格请以店内为准。",
+    catBakery:"烘焙", catDrink:"饮品", price:"请到店确认",
+    visitTitle:"交通指南", lHours:"营业时间", lAccess:"交通", lParking:"停车",
+    access:"位于延南洞城美山路，请上楼至2楼入口",
+    parking:"没有专用停车场，建议乘坐公共交通",
+  },
+};
+const FLOORS = [
+  { code:"RF", tag:{ko:"수면",en:"Surface",ja:"水面",zh:"海面"},
+    t:{ko:"루프탑 · 야외 좌석",en:"Rooftop · Outdoor seats",ja:"ルーフトップ・屋外席",zh:"屋顶 · 户外座位"},
+    d:{ko:"하늘과 연남동 골목이 보이는 자리. 비나 강풍, 한파에는 닫을 수 있어요.",en:"Open sky over Yeonnam. May close in rain, strong wind or cold weather.",ja:"空と延南洞の路地が見える席。雨・強風・寒波の日は閉鎖する場合があります。",zh:"可以看到天空和延南洞小巷。下雨、大风或严寒时可能关闭。"} },
+  { code:"3F", tag:{ko:"중층",en:"Mid-water",ja:"中層",zh:"中层"},
+    t:{ko:"3층 · 창가와 넓은 테이블",en:"3F · Windows & big tables",ja:"3階・窓際と大きなテーブル",zh:"3楼 · 窗边与大桌"},
+    d:{ko:"푸른 조명 아래 오래 머물기 좋은 층. 일행이 많을 때 추천해요.",en:"Blue-lit and calm, good for longer stays and groups.",ja:"青い照明の落ち着いたフロア。グループにおすすめです。",zh:"蓝色灯光，适合久坐和多人聚会。"} },
+  { code:"2F", tag:{ko:"심해",en:"Deep",ja:"深海",zh:"深海"},
+    t:{ko:"2층 · 주문과 베이커리",en:"2F · Order & bakery",ja:"2階・注文とベーカリー",zh:"2楼 · 点餐与烘焙"},
+    d:{ko:"입구와 주문 카운터가 있는 층. 갓 나온 빵을 고르고 원하는 층으로 올라가세요.",en:"Entrance and counter. Pick your bread, then head up to any floor.",ja:"入口と注文カウンターがあります。パンを選んでお好きな階へどうぞ。",zh:"入口和点餐台所在楼层。选好面包后可前往任意楼层。"} },
+];
+const MANNERS = [
+  { i:"face", t:{ko:"다른 손님 얼굴은 피해주세요",en:"Keep other guests out of frame",ja:"他のお客様の顔は写さないで",zh:"请避免拍到其他顾客"},
+    d:{ko:"인물 사진은 일행만 담아주세요.",en:"Only photograph your own group.",ja:"人物撮影はお連れ様のみで。",zh:"人物照请只拍同行者。"} },
+  { i:"tripod", t:{ko:"장비 촬영은 사전 DM",en:"DM us before pro shoots",ja:"機材撮影は事前にDMを",zh:"专业拍摄请先私信"},
+    d:{ko:"삼각대 · 조명 · 상업 촬영은 미리 알려주세요.",en:"Tripods, lighting or commercial shoots need approval.",ja:"三脚・照明・商業撮影は事前連絡を。",zh:"三脚架、灯光或商业拍摄需提前沟通。"} },
+  { i:"rail", t:{ko:"루프탑 난간은 위험해요",en:"Stay off the rooftop railing",ja:"屋上の手すりに注意",zh:"请勿倚靠屋顶栏杆"},
+    d:{ko:"기대거나 올라가서 촬영하지 마세요.",en:"Don't lean on or climb it for photos.",ja:"寄りかかったり登ったりしないでください。",zh:"请勿倚靠或攀爬拍照。"} },
+  { i:"bread", t:{ko:"빵 진열대 앞은 짧게",en:"Be quick at the bread display",ja:"パン棚の前は手短に",zh:"面包柜前请快速拍摄"},
+    d:{ko:"주문하는 손님을 위해 자리를 비켜주세요.",en:"Others are waiting to order.",ja:"注文するお客様に譲ってください。",zh:"请为点餐顾客让出位置。"} },
+];
+const MENU = {
+  catBakery:[
+    { n:{ko:"소금빵",en:"Salt butter roll",ja:"塩パン",zh:"盐面包"}, d:{ko:"버터 향 가득한 대표 빵",en:"Our buttery signature",ja:"バターが香る看板パン",zh:"黄油香浓的招牌面包"} },
+    { n:{ko:"크루아상",en:"Croissant",ja:"クロワッサン",zh:"可颂"}, d:{ko:"매일 아침 구워요",en:"Baked every morning",ja:"毎朝焼き上げ",zh:"每天早上现烤"} },
+    { n:{ko:"오션 블루 케이크",en:"Ocean blue cake",ja:"オーシャンブルーケーキ",zh:"海洋蓝蛋糕"}, d:{ko:"대표 메뉴 예시",en:"Signature example",ja:"代表メニュー例",zh:"代表菜单示例"} },
+  ],
+  catDrink:[
+    { n:{ko:"아메리카노",en:"Americano",ja:"アメリカーノ",zh:"美式咖啡"}, d:{ko:"고소한 블렌드",en:"Nutty house blend",ja:"香ばしいブレンド",zh:"坚果风味拼配"} },
+    { n:{ko:"카페 라떼",en:"Caffè latte",ja:"カフェラテ",zh:"拿铁"}, d:{ko:"부드러운 우유",en:"Smooth and milky",ja:"まろやかなミルク",zh:"口感顺滑"} },
+    { n:{ko:"딥블루 에이드",en:"Deep blue ade",ja:"ディープブルーエイド",zh:"深蓝气泡饮"}, d:{ko:"바다를 담은 시그니처 음료",en:"Our ocean-colored signature",ja:"海を映したシグネチャー",zh:"海洋色招牌饮品"} },
+  ],
+};
+/* ===== 수정 영역 끝 ===== */
+
+const ICON = {
+  face:'<circle cx="12" cy="12" r="8.5"/><path d="M9 10h.01M15 10h.01M9 15.5c1.8 1.2 4.2 1.2 6 0"/><path d="M4 4l16 16"/>',
+  tripod:'<rect x="7" y="3" width="10" height="7" rx="2"/><path d="M12 10v3M12 13l-6 8M12 13l6 8"/>',
+  rail:'<path d="M3 8h18M3 8v12M9 8v12M15 8v12M21 8v12M3 14h18"/>',
+  bread:'<path d="M4 11a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5c0 1-1 2-2 2v6H6v-6c-1 0-2-1-2-2z"/>',
+};
+const svg = k => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[k]}</svg>`;
+
+function setLang(l){
+  if (!T[l]) l = "ko";
+  document.documentElement.lang = l === "zh" ? "zh" : l;
+  document.querySelectorAll("[data-i18n]").forEach(el => el.textContent = T[l][el.dataset.i18n]);
+  document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === l));
+  document.getElementById("floorList").innerHTML = FLOORS.map(f => `<div class="floor"><div class="fh"><b>${f.code}</b><span class="tag">${f.tag[l]}</span></div><h3>${f.t[l]}</h3><p>${f.d[l]}</p></div>`).join("");
+  document.getElementById("mannerList").innerHTML = MANNERS.map(m => `<div class="manner">${svg(m.i)}<h4>${m.t[l]}</h4><p>${m.d[l]}</p></div>`).join("");
+  document.getElementById("menuList").innerHTML = Object.entries(MENU).map(([cat, items]) =>
+    `<p class="mcat">${T[l][cat]}</p><div class="mlist">${items.map(i => `<div class="mrow"><b>${i.n[l]}<small>${i.d[l]}</small></b><em>${i.p || T[l].price}</em></div>`).join("")}</div>`).join("");
+  document.title = `OVERDEEP · ${T[l].heroSub}`;
+  try { localStorage.setItem("overdeep-lang", l); } catch {}
+}
+document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
+
+let initial = "ko";
+try { initial = localStorage.getItem("overdeep-lang") || ""; } catch {}
+if (!initial){ const nl = (navigator.language || "ko").slice(0,2); initial = T[nl] ? nl : "ko"; }
+setLang(initial);
+</script>
+</body>
+</html>
