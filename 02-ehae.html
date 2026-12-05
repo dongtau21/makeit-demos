@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>이해 EHAE · 스페셜티 커피 · 성산동</title>
+<meta name="description" content="성미산로 67, 스페셜티 핸드드립 커피 이해 EHAE. 지금 내리는 원두 라인업과 테이스팅 노트, 오시는 길.">
+<meta name="theme-color" content="#F4F2EC">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{--ivory:#F4F2EC;--paper:#FCFBF8;--graphite:#262826;--grey:#6E716C;--hair:#DAD8D0;--green:#1E4A3B;--green2:#DCE6DF}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Pretendard Variable",Pretendard,"Noto Sans KR",system-ui,sans-serif;background:#E7E5DE;color:var(--graphite);line-height:1.6;-webkit-font-smoothing:antialiased;word-break:keep-all;font-feature-settings:"tnum"}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:4px}
+.app{max-width:440px;margin:0 auto;background:var(--ivory);min-height:100vh;padding-bottom:90px}
+@media(min-width:480px){.app{box-shadow:0 30px 80px rgba(38,40,38,.16)}}
+
+.top{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;font-size:13px}
+.top b{font-weight:700;letter-spacing:.12em}
+.top nav{display:flex;gap:16px;color:var(--grey)}
+
+.hero{padding:40px 24px 0}
+.hero h1{font-size:96px;font-weight:200;letter-spacing:-.06em;line-height:.9}
+.hero .en{display:flex;justify-content:space-between;margin-top:16px;font-size:13px;color:var(--grey);border-top:1px solid var(--graphite);padding-top:10px}
+.hero .lead{margin-top:28px;font-size:18px;line-height:1.6;font-weight:500;max-width:17em}
+.state{display:flex;align-items:center;gap:8px;margin-top:20px;font-size:14px;color:var(--grey)}
+.state i{width:7px;height:7px;border-radius:50%;background:var(--green)}
+
+.now{margin:30px 24px 0;background:var(--green);color:#EEF2EE;border-radius:4px;padding:22px 22px 20px;position:relative}
+.now small{font-size:12px;opacity:.7}
+.now h3{font-size:22px;font-weight:600;margin-top:4px;letter-spacing:-.01em}
+.now p{font-size:13px;opacity:.82;margin-top:2px}
+.now .notes{margin-top:14px;font-size:14px}
+.cta{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 24px 0}
+.btn{height:52px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:600;font-size:15px;border-radius:4px}
+.btn svg{width:17px;height:17px}
+.btn.solid{background:var(--graphite);color:var(--paper)}
+.btn.line{border:1px solid var(--graphite)}
+
+section.block{padding:56px 24px 0}
+.h2{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--graphite);padding-bottom:10px}
+.h2 h2{font-size:22px;font-weight:700;letter-spacing:-.02em}
+.h2 span{font-size:13px;color:var(--grey)}
+.desc{font-size:14px;color:var(--grey);margin-top:12px}
+
+.sort{display:flex;gap:6px;margin-top:18px;overflow-x:auto}
+.sort button{height:36px;padding:0 14px;border:1px solid var(--hair);border-radius:999px;font-size:13px;white-space:nowrap;color:var(--grey)}
+.sort button[aria-pressed="true"]{background:var(--graphite);border-color:var(--graphite);color:var(--paper)}
+
+.bean{background:var(--paper);padding:20px;margin-top:10px;border-left:3px solid var(--green)}
+.bean .head{display:flex;justify-content:space-between;gap:10px}
+.bean h3{font-size:18px;font-weight:700;letter-spacing:-.01em;line-height:1.35}
+.bean .meta{font-size:13px;color:var(--grey);margin-top:2px}
+.bean .roast{font-size:12px;border:1px solid var(--hair);height:26px;padding:0 9px;display:inline-flex;align-items:center;border-radius:999px;white-space:nowrap;color:var(--grey)}
+.meter{display:grid;grid-template-columns:52px 1fr 20px;align-items:center;gap:10px;margin-top:10px;font-size:13px}
+.meter:first-of-type{margin-top:16px}
+.meter .seg5{display:grid;grid-template-columns:repeat(5,1fr);gap:3px}
+.meter .seg5 i{height:6px;background:var(--hair)}
+.meter .seg5 i.on{background:var(--green)}
+.meter b{font-weight:600;text-align:right;color:var(--grey)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.tags span{font-size:13px;background:var(--green2);color:var(--green);padding:4px 10px;border-radius:999px}
+.bean .foot{display:flex;justify-content:space-between;margin-top:14px;padding-top:12px;border-top:1px dashed var(--hair);font-size:13px;color:var(--grey)}
+
+.drinks{margin-top:14px}
+.drink{display:flex;justify-content:space-between;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--hair)}
+.drink span{font-weight:600}
+.drink small{display:block;font-weight:400;color:var(--grey);font-size:13px}
+.drink em{font-style:normal;font-size:13px;color:var(--grey)}
+
+.visit{margin-top:16px;background:var(--paper);padding:20px}
+.visit .addr{font-size:17px;font-weight:600}
+.visit .addr small{display:block;font-size:13px;color:var(--grey);font-weight:400}
+dl.kv{margin-top:16px}
+dl.kv div{display:flex;gap:16px;padding:11px 0;border-top:1px solid var(--hair);font-size:14px}
+dl.kv dt{width:56px;color:var(--grey);flex:none}
+.mini{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
+.mini a,.mini button{height:44px;border:1px solid var(--hair);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;border-radius:4px}
+footer{padding:48px 24px 24px;font-size:12px;color:var(--grey)}
+footer b{display:block;font-size:28px;font-weight:200;color:var(--graphite);letter-spacing:-.04em}
+
+.bar{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:440px;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(244,242,236,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--hair);z-index:5}
+.bar .btn{height:48px}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--graphite);color:#fff;padding:10px 16px;font-size:14px;border-radius:4px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
+.toast.show{opacity:1}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="top"><b>EHAE</b><nav aria-label="페이지 이동"><a href="#beans">원두</a><a href="#menu">메뉴</a><a href="#visit">오시는 길</a></nav></header>
+
+  <section class="hero">
+    <h1>이해</h1>
+    <div class="en"><span>EHAE specialty coffee</span><span>성미산로 67</span></div>
+    <p class="lead">한 잔씩 손으로 내리는 스페셜티 커피. 원두를 고르면 그 맛을 설명해 드려요.</p>
+    <p class="state" id="state"><i></i><span></span></p>
+  </section>
+
+  <div class="now" id="nowBean" aria-live="polite"></div>
+  <div class="cta">
+    <a class="btn solid" href="https://naver.me/5zXoj6t7" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>길찾기</a>
+    <a class="btn line" href="https://instagram.com/ehae.specialty" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>인스타그램</a>
+  </div>
+
+  <section class="block" id="beans">
+    <div class="h2"><h2>원두 라인업</h2><span id="beanCount"></span></div>
+    <p class="desc">입고에 따라 라인업이 바뀌어요. 산미와 바디감을 보고 취향에 맞는 원두를 골라보세요.</p>
+    <div class="sort" role="group" aria-label="정렬">
+      <button aria-pressed="true" data-sort="default">추천순</button>
+      <button aria-pressed="false" data-sort="acidity">산미 높은 순</button>
+      <button aria-pressed="false" data-sort="body">바디감 높은 순</button>
+    </div>
+    <div id="beanList"></div>
+  </section>
+
+  <section class="block" id="menu">
+    <div class="h2"><h2>메뉴</h2><span>대표 메뉴 예시</span></div>
+    <div class="drinks" id="drinkList"></div>
+    <p class="desc">가격은 원두와 시즌에 따라 달라요. 매장에서 확인해 주세요.</p>
+  </section>
+
+  <section class="block" id="visit">
+    <div class="h2"><h2>오시는 길</h2><span>성산동</span></div>
+    <div class="visit">
+      <p class="addr">서울 마포구 성미산로 67<small>1층 오른쪽 출입문</small></p>
+      <dl class="kv">
+        <div><dt>영업</dt><dd id="hoursText">영업시간과 휴무는 인스타그램 공지에서 확인해 주세요</dd></div>
+        <div><dt>주차</dt><dd>전용 주차 공간이 없어요. 대중교통 이용을 권해요.</dd></div>
+        <div><dt>인스타</dt><dd><a href="https://instagram.com/ehae.specialty" target="_blank" rel="noopener"><u>@ehae.specialty</u></a></dd></div>
+      </dl>
+      <div class="mini">
+        <a href="https://naver.me/5zXoj6t7" target="_blank" rel="noopener">네이버 지도</a>
+        <button id="copyAddr">주소 복사</button>
+      </div>
+    </div>
+  </section>
+
+  <footer><b>이해</b>EHAE specialty coffee · 서울 마포구 성미산로 67 1층<br>© 2026 EHAE</footer>
+</div>
+
+<div class="bar">
+  <a class="btn solid" href="https://naver.me/5zXoj6t7" target="_blank" rel="noopener">길찾기</a>
+  <a class="btn line" href="https://ig.me/m/ehae.specialty" target="_blank" rel="noopener">DM 문의</a>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+/* =====================================================
+   사장님 수정 영역 — 아래 배열만 바꾸면 화면이 바뀌어요
+   acidity / body : 1(낮음) ~ 5(높음)
+   price : 숫자를 넣으면 "6,500원"처럼 표시, null이면 "매장 확인"
+   ===================================================== */
+const BEANS = [
+  { name:"에티오피아 예가체프", origin:"Ethiopia · Yirgacheffe", process:"워시드", roast:"라이트",
+    acidity:5, body:2, notes:["자스민","레몬 제스트","얼그레이"], price:null, featured:true },
+  { name:"케냐 키린야가 AA", origin:"Kenya · Kirinyaga", process:"워시드", roast:"라이트 미디엄",
+    acidity:4, body:3, notes:["블랙커런트","자몽","흑설탕"], price:null },
+  { name:"콜롬비아 우일라", origin:"Colombia · Huila", process:"허니", roast:"미디엄",
+    acidity:3, body:3, notes:["레드애플","캐러멜","밀크초콜릿"], price:null },
+  { name:"과테말라 안티구아", origin:"Guatemala · Antigua", process:"워시드", roast:"미디엄 다크",
+    acidity:2, body:4, notes:["코코아","구운 견과","시나몬"], price:null },
+  { name:"이해 하우스 블렌드", origin:"Brazil · Ethiopia", process:"블렌드", roast:"미디엄 다크",
+    acidity:2, body:5, notes:["다크초콜릿","헤이즐넛","단맛 긴 여운"], price:null },
+];
+const DRINKS = [
+  { name:"핸드드립", desc:"라인업에서 원두 선택", price:null },
+  { name:"에스프레소", desc:"하우스 블렌드", price:null },
+  { name:"아메리카노", desc:"하우스 블렌드 · 싱글 변경 가능", price:null },
+  { name:"카페 라떼", desc:"바디감 좋은 블렌드로", price:null },
+  { name:"원두 200g", desc:"분쇄 요청 가능", price:null },
+];
+const HOURS = null; // 예: {0:null,1:["11:00","20:00"],...} 형식으로 채우면 영업 상태가 자동 표시돼요
+/* ===== 수정 영역 끝 ===== */
+
+const won = p => p == null ? "매장 확인" : p.toLocaleString("ko-KR") + "원";
+const meter = (label, v) => `<div class="meter"><span>${label}</span><span class="seg5" role="img" aria-label="${label} 5단계 중 ${v}">${[1,2,3,4,5].map(i=>`<i class="${i<=v?"on":""}"></i>`).join("")}</span><b>${v}</b></div>`;
+
+function renderBeans(list){
+  document.getElementById("beanList").innerHTML = list.map(b => `
+    <article class="bean">
+      <div class="head"><div><h3>${b.name}</h3><p class="meta">${b.origin} · ${b.process}</p></div><span class="roast">${b.roast}</span></div>
+      ${meter("산미", b.acidity)}${meter("바디감", b.body)}
+      <div class="tags">${b.notes.map(n=>`<span>${n}</span>`).join("")}</div>
+      <div class="foot"><span>핸드드립</span><span>${won(b.price)}</span></div>
+    </article>`).join("");
+}
+renderBeans(BEANS);
+document.getElementById("beanCount").textContent = `${BEANS.length}종`;
+
+const f = BEANS.find(b => b.featured) || BEANS[0];
+document.getElementById("nowBean").innerHTML = `<small>지금 추천하는 원두</small><h3>${f.name}</h3><p>${f.origin} · ${f.process} · ${f.roast}</p><p class="notes">${f.notes.join(", ")}</p>`;
+
+document.querySelectorAll(".sort button").forEach(btn => btn.addEventListener("click", () => {
+  document.querySelectorAll(".sort button").forEach(x => x.setAttribute("aria-pressed", x === btn));
+  const k = btn.dataset.sort;
+  renderBeans(k === "default" ? BEANS : [...BEANS].sort((a,b) => b[k] - a[k]));
+}));
+
+document.getElementById("drinkList").innerHTML = DRINKS.map(d => `<div class="drink"><span>${d.name}<small>${d.desc}</small></span><em>${won(d.price)}</em></div>`).join("");
+
+/* 영업 상태 */
+(function(){
+  const el = document.querySelector("#state span");
+  if (!HOURS){ el.textContent = "영업시간은 인스타그램 공지에서 확인해 주세요"; return; }
+  const now = new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Seoul"}));
+  const h = HOURS[now.getDay()], cur = now.getHours()*60+now.getMinutes();
+  const m = s => +s.split(":")[0]*60 + +s.split(":")[1];
+  el.textContent = !h ? "오늘은 쉬어요" : (cur>=m(h[0]) && cur<m(h[1])) ? `지금 영업 중 · ${h[1]} 마감` : `오늘 ${h[0]} – ${h[1]} 영업`;
+  document.getElementById("hoursText").textContent = Object.entries(HOURS).map(([d,v]) => `${"일월화수목금토"[d]} ${v ? v.join("–") : "휴무"}`).join(", ");
+})();
+
+document.getElementById("copyAddr").addEventListener("click", async () => {
+  const t = document.getElementById("toast");
+  try { await navigator.clipboard.writeText("서울 마포구 성미산로 67 1층"); t.textContent = "주소를 복사했어요"; }
+  catch { t.textContent = "서울 마포구 성미산로 67 1층"; }
+  t.classList.add("show"); setTimeout(() => t.classList.remove("show"), 1800);
+});
+</script>
+</body>
+</html>
